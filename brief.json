@@ -1,90 +1,90 @@
 {
-  "date": "2026-11-29",
-  "ts": "2026-11-29T12:08:44.541Z",
+  "date": "2026-11-30",
+  "ts": "2026-11-30T12:12:10.368Z",
   "brief": [
     {
-      "t": "START HERE: Call Aaron and Evelyn, with Sam looped in, to settle Silk’s lot disposition before further fulfillment.",
+      "t": "START HERE: Call Aaron and Evelyn, with Sam looped in, to obtain Silk’s authorized lot disposition before further fulfillment.",
       "hot": true
     },
     {
-      "t": "ACT NOW 1: Silk — unresolved discrepancy, 16 days old. Luke signed; microbial/QA release and lot-to-shipment reconciliation remain unverified. Aaron/Evelyn need the authorized disposition. Send internally: Aaron and Evelyn, reconcile both Silk lots, microbial results, batch records and shipments with Sam today, and record the authorized disposition before further fulfillment.",
+      "t": "ACT NOW 1: Silk — unresolved discrepancy, 17 days old. Luke signed; microbial/QA release and lot-to-shipment reconciliation remain unverified. Aaron and Evelyn need the disposition decision. Send internally: Aaron and Evelyn, reconcile both Silk lots, microbial results, batch records and shipments with Sam today, and record the authorized disposition before further fulfillment.",
       "hot": true
     },
     {
-      "t": "ACT NOW 2: Luke/Roon QC — close the handoff and run decision. QC request four days old; December1 requested run two days away, not accepted. Six LC COAs already forwarded; acceptance, FSS handoff, physical-lot matching and R7 timing remain open. Send internally: Evelyn and Ron, confirm usable LC/FSS documents against actual lots, then review R7 test dates and QA disposition with Aaron and Sam before committing Roon’s run.",
+      "t": "ACT NOW 2: Luke/Roon — decide tomorrow’s requested run today. QC request five days old. December1 run is requested, not accepted; LC acceptance, FSS handoff, lot matching and actual R7 test timing remain open. Six LC COAs were already forwarded. Send internally: Evelyn and Ron, confirm usable LC/FSS documents against actual lots and bring the R7 test dates and QA disposition to Aaron and Sam for a dated run decision today.",
       "hot": true
     },
     {
-      "t": "ACT NOW 3: Heritage — settle the disputed obligor. Joseph says Flex placed the order. Your December3 warning is four days away; no disposal or collections authority established. Send internally: Sam and Finance, reconcile the contracting party, invoices and stock, and approve the response before any disposal or collections action.",
+      "t": "ACT NOW 3: Heritage — settle the contracting-party dispute. You replied yesterday; Joseph now asks whether Michael is unresponsive. That does not settle who owes or authorize disposal. Your December3 warning is three days away. Send internally: Sam and Finance, review Joseph’s latest reply against the contract, invoices and stock, and approve the response and stock disposition before any disposal or collections action.",
       "hot": true
     }
   ],
   "next": [
-    "Recommendation: Resolve Silk first; obtain documented QA decisions rather than treating paperwork or delivery notices as release.",
-    "Scheduled: Six calendar events through Thursday morning; nearest MondayNovember30 9:30AM Eastern tentative. Resolve11AM Ecolab/team overlap. CRM19active:12overdue,5future,2undated; next date-only taskDecember1, time unspecified.",
-    "Noise: 11 new messages screened out of owner full-body triage; Email independently read all15 fresh bodies. Lower-ranked backlog retained, not cleared.",
-    "Hunter remains displaced, not cleared; no new verified blocker displaces today’s three priorities.",
-    "Outlook/CRM/calendar reviewed. WhatsApp signed out; relink from Aidan’s phone. Older unread coverage partial. No operational actions taken."
+    "Recommendation: Resolve Silk first, then obtain a documented Roon run decision today; paperwork and shipment notices are not QA release.",
+    "Scheduled: Seven calendar events through Friday morning; nearest today9:30AM Eastern tentative. Resolve today’s11AM Ecolab/team overlap. CRM19active,12overdue; next date-only taskDecember1, time unspecified.",
+    "Noise: 21 fresh messages screened out of owner full-body triage; lower-ranked backlog remains tracked, not cleared.",
+    "Hunter remains displaced, not cleared; no fresh verified operational blocker displaces the three priorities.",
+    "Outlook/CRM/calendar reviewed. WhatsApp signed out; relink from Aidan’s phone. Older unread/awaiting-reply coverage partial. No operational actions taken."
   ],
   "kb": [],
   "signal": "Protect controlled release and unblock existing QC before buying or promising production.",
   "redflags": [
-    "Luke signed; microbial/QA release and lot-to-shipment reconciliation remain unverified. Aaron/Evelyn need the authorized disposition.",
-    "QC request four days old; December1 requested run two days away, not accepted. Six LC COAs already forwarded; acceptance, FSS handoff, physical-lot matching and R7 timing remain open.",
-    "Joseph says Flex placed the order. Your December3 warning is four days away; no disposal or collections authority established."
+    "Luke signed; microbial/QA release and lot-to-shipment reconciliation remain unverified. Aaron and Evelyn need the disposition decision.",
+    "QC request five days old. December1 run is requested, not accepted; LC acceptance, FSS handoff, lot matching and actual R7 test timing remain open. Six LC COAs were already forwarded.",
+    "You replied yesterday; Joseph now asks whether Michael is unresponsive. That does not settle who owes or authorize disposal. Your December3 warning is three days away."
   ],
   "team": [
     {
       "agent": "purchasing",
-      "request_id": "cmd_20261129_0700_et_status",
-      "status": "Full revised assessment received07:05ET within10min after one anchored source repair. Four owner-supplied originals assessed, not independent mailbox/CRM/PDF audit. Package-specific VEVOR notices, AmazonETA and Amex approved-transaction alert establish no receipt/qualification/current decline. Historical SliceO raw typo rejected; correct630596458/14.80charged0due. No operational closure or further repair."
+      "request_id": "cmd_20261130_0700_et_status",
+      "status": "Full revised bounded review received12:07Z within10min after sole accepted source repair. Five owner-original partial excerpts, not independent mailbox/CRM/PDF audit. Owner full originals establish pliers8606/tools8608, Aidan already repliedJoseph, SeanFebruaryrequest, Westontestunknown. Correct8kgGatte not8items. No operational closure/further repair."
     },
     {
       "agent": "email",
-      "request_id": "cmd_20261129_0700_et_status",
-      "status": "Substantive report completed12:06:25.814Z within10min. Independently full-read15fresh messages;352unique localfullbodies across entire review, not352fresh,0errors.6fresh+69quiet safe originals transported;0newSent,22quietSentNov19–27.39drafts allfullread/compared unchanged,15supplier subset;39inventory0changedbodyreadbacks transported, not39transportedbodies/signatureproof. OlderunreadNov18–23/27 capped50; awaitingreply notexhaustive. No operational actions."
+      "request_id": "cmd_20261130_0700_et_status",
+      "status": "Full report received12:11Z within10min. ConnectedOutlook35freshallfolder includes1Sent versusowner34inbound;382total localfullbodies not382fresh.12fresh+61quiet original excerpts transported. Draftcorrection56current:39dated2026comparedunchanged+17olderunbaselined;all56locallyfullread,56inventory0changedfullbodyreadbacks transported,15historicalsupplier subset;notrendering/readinessproof. Olderunread50capped/awaitingreplytargetednotexhaustive. No operational actions."
     }
   ],
   "pipeline": null,
   "pipelineDeals": [],
-  "noise": "11 new messages screened out of owner full-body triage; Email independently read all15 fresh bodies. Lower-ranked backlog retained, not cleared.",
+  "noise": "21 fresh messages screened out of owner full-body triage; lower-ranked backlog remains tracked, not cleared.",
   "teamMembers": {
     "aidan": {
       "display_name": "Aidan",
-      "top_task": "Silk — unresolved discrepancy, 16 days old",
+      "top_task": "Silk — unresolved discrepancy, 17 days old",
       "tasks": [
-        "Silk — unresolved discrepancy, 16 days old",
-        "Luke/Roon QC — close the handoff and run decision",
-        "Heritage — settle the disputed obligor"
+        "Silk — unresolved discrepancy, 17 days old",
+        "Luke/Roon — decide tomorrow’s requested run today",
+        "Heritage — settle the contracting-party dispute"
       ],
       "notes": "Supplier costs only. No customer/deal/quote edits or commercial commitments."
     }
   },
   "revenueActions": [
     {
-      "title": "Silk — unresolved discrepancy, 16 days old",
-      "why": "Luke signed; microbial/QA release and lot-to-shipment reconciliation remain unverified. Aaron/Evelyn need the authorized disposition.",
+      "title": "Silk — unresolved discrepancy, 17 days old",
+      "why": "Luke signed; microbial/QA release and lot-to-shipment reconciliation remain unverified. Aaron and Evelyn need the disposition decision.",
       "owner": "Aidan with human Sam, Aaron, Evelyn and Ron",
-      "timing": "Today November29 before further fulfillment; November13 discrepancy16calendar days old, no invented contractual overdue date",
+      "timing": "Today November30 before further fulfillment; November13 discrepancy17calendar days old, not contractual overdue",
       "send": "Aaron and Evelyn, reconcile both Silk lots, microbial results, batch records and shipments with Sam today, and record the authorized disposition before further fulfillment.",
       "est_value": "UNVERIFIED",
       "value": "Operational continuity"
     },
     {
-      "title": "Luke/Roon QC — close the handoff and run decision",
-      "why": "QC request four days old; December1 requested run two days away, not accepted. Six LC COAs already forwarded; acceptance, FSS handoff, physical-lot matching and R7 timing remain open.",
+      "title": "Luke/Roon — decide tomorrow’s requested run today",
+      "why": "QC request five days old. December1 run is requested, not accepted; LC acceptance, FSS handoff, lot matching and actual R7 test timing remain open. Six LC COAs were already forwarded.",
       "owner": "Aidan with Evelyn, Ron, Aaron and human Sam",
-      "timing": "Today November29 before committing production; QC requestNovember25 four days old, no promised completion date; requestedDecember1 run two calendar days away",
-      "send": "Evelyn and Ron, confirm usable LC/FSS documents against actual lots, then review R7 test dates and QA disposition with Aaron and Sam before committing Roon’s run.",
+      "timing": "Today November30 before any December1 production commitment; requestNovember25 five days old, no promised completion date",
+      "send": "Evelyn and Ron, confirm usable LC/FSS documents against actual lots and bring the R7 test dates and QA disposition to Aaron and Sam for a dated run decision today.",
       "est_value": "UNVERIFIED",
       "value": "Operational continuity"
     },
     {
-      "title": "Heritage — settle the disputed obligor",
-      "why": "Joseph says Flex placed the order. Your December3 warning is four days away; no disposal or collections authority established.",
+      "title": "Heritage — settle the contracting-party dispute",
+      "why": "You replied yesterday; Joseph now asks whether Michael is unresponsive. That does not settle who owes or authorize disposal. Your December3 warning is three days away.",
       "owner": "Aidan with human Sam, Finance and legal",
-      "timing": "Review today November29; beforeDecember3 existing warning or any disposition/collections, not overdue",
-      "send": "Sam and Finance, reconcile the contracting party, invoices and stock, and approve the response before any disposal or collections action.",
+      "timing": "Review today November30; beforeDecember3 existing warning or any disposition/collections, not overdue",
+      "send": "Sam and Finance, review Joseph’s latest reply against the contract, invoices and stock, and approve the response and stock disposition before any disposal or collections action.",
       "est_value": "UNVERIFIED",
       "value": "Operational continuity"
     }
@@ -92,41 +92,41 @@
   "topTasks": [
     {
       "rank": 1,
-      "title": "Silk — unresolved discrepancy, 16 days old",
-      "why": "Luke signed; microbial/QA release and lot-to-shipment reconciliation remain unverified. Aaron/Evelyn need the authorized disposition.",
+      "title": "Silk — unresolved discrepancy, 17 days old",
+      "why": "Luke signed; microbial/QA release and lot-to-shipment reconciliation remain unverified. Aaron and Evelyn need the disposition decision.",
       "owner": "Aidan with human Sam, Aaron, Evelyn and Ron",
-      "due": "Today November29 before further fulfillment; November13 discrepancy16calendar days old, no invented contractual overdue date",
+      "due": "Today November30 before further fulfillment; November13 discrepancy17calendar days old, not contractual overdue",
       "priority": "high",
       "revenue": "Operational continuity"
     },
     {
       "rank": 2,
-      "title": "Luke/Roon QC — close the handoff and run decision",
-      "why": "QC request four days old; December1 requested run two days away, not accepted. Six LC COAs already forwarded; acceptance, FSS handoff, physical-lot matching and R7 timing remain open.",
+      "title": "Luke/Roon — decide tomorrow’s requested run today",
+      "why": "QC request five days old. December1 run is requested, not accepted; LC acceptance, FSS handoff, lot matching and actual R7 test timing remain open. Six LC COAs were already forwarded.",
       "owner": "Aidan with Evelyn, Ron, Aaron and human Sam",
-      "due": "Today November29 before committing production; QC requestNovember25 four days old, no promised completion date; requestedDecember1 run two calendar days away",
+      "due": "Today November30 before any December1 production commitment; requestNovember25 five days old, no promised completion date",
       "priority": "high",
       "revenue": "Operational continuity"
     },
     {
       "rank": 3,
-      "title": "Heritage — settle the disputed obligor",
-      "why": "Joseph says Flex placed the order. Your December3 warning is four days away; no disposal or collections authority established.",
+      "title": "Heritage — settle the contracting-party dispute",
+      "why": "You replied yesterday; Joseph now asks whether Michael is unresponsive. That does not settle who owes or authorize disposal. Your December3 warning is three days away.",
       "owner": "Aidan with human Sam, Finance and legal",
-      "due": "Review today November29; beforeDecember3 existing warning or any disposition/collections, not overdue",
+      "due": "Review today November30; beforeDecember3 existing warning or any disposition/collections, not overdue",
       "priority": "high",
       "revenue": "Operational continuity"
     }
   ],
   "pipelineStat": {
-    "note": "Six calendar events through Thursday morning; nearest MondayNovember30 9:30AM Eastern tentative. Resolve11AM Ecolab/team overlap. CRM19active:12overdue,5future,2undated; next date-only taskDecember1, time unspecified.",
+    "note": "Seven calendar events through Friday morning; nearest today9:30AM Eastern tentative. Resolve today’s11AM Ecolab/team overlap. CRM19active,12overdue; next date-only taskDecember1, time unspecified.",
     "open_purchase_orders": null,
     "open_purchase_orders_value": "UNVERIFIED",
     "long_lead_items": [],
     "unverified_raw_material_prices": [],
     "overdue_purchasing_tasks": [],
     "suppliers_awaiting_response": "UNVERIFIED",
-    "last_verified": "2026-11-29T12:08:44.542Z"
+    "last_verified": "2026-11-30T12:12:10.368Z"
   },
   "purchasingIntelligence": null
 }
