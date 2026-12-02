@@ -1,90 +1,90 @@
 {
-  "date": "2026-12-01",
-  "ts": "2026-12-01T12:14:31.557Z",
+  "date": "2026-12-02",
+  "ts": "2026-12-02T12:13:48.143Z",
   "brief": [
     {
-      "t": "START HERE: Call Aaron and Evelyn, with Sam looped in, for Silk’s authorized lot disposition before further fulfillment.",
+      "t": "START HERE: Call Aaron and Evelyn, with Sam looped in, for Silk's authorized lot disposition before further fulfillment.",
       "hot": true
     },
     {
-      "t": "ACT NOW 1: Silk — discrepancy unresolved for 18 days. Luke signed, but microbial/QA disposition and lot-to-shipment reconciliation remain unverified. CRM’s ‘in filling’ note is not release. Aaron and Evelyn need the decision. Send internally: Aaron and Evelyn, reconcile both Silk lots, microbial results, batch records and shipments with Sam today, and record the authorized disposition before further fulfillment.",
+      "t": "ACT NOW 1: Silk: obtain authorized lot disposition. November 13 discrepancy is 19 days old, not a contractual overdue calculation. Luke signed; microbial/QA disposition and lot-to-shipment reconciliation remain unverified. CRM Filling & Packaging is not QA release. Send internally: Aaron and Evelyn, reconcile both Silk lots, microbial results, batch records and shipments with Sam today, and record the authorized disposition before further fulfillment.",
       "hot": true
     },
     {
-      "t": "ACT NOW 2: Roon — today’s requested run is not approved. QC request is six days old. Several FSS/LC materials now show Raw, but remaining quarantine, lot matching and actual R7 test completion still need a dated QA/run decision. Ron and Evelyn are needed. Send internally: Ron and Evelyn, bring the remaining QC lots and actual R7 test dates/results to Aaron and Sam this morning for a documented run decision before committing production.",
+      "t": "ACT NOW 2: Roon: verify yesterday's run outcome and remaining release gates. The November 25 QC request is seven days old. December 1's requested run date passed without verified PLL acceptance or outcome; December 4's requested shipment is two days away, not an accepted promise. Some materials are Raw; remaining quarantine, lot matching and R7 test completion remain open. Send internally: Ron and Evelyn, bring the actual December 1 run status, R7 test dates/results and remaining QC lots to Aaron and Sam this morning for a documented production and shipment decision.",
       "hot": true
     },
     {
-      "t": "ACT NOW 3: Riri’s Remedies — verify today’s 250-unit shipment. Richard’s ETA request is six days old. Laura assigned Steve to pack 250 batched/labeled tallow and asked about shipping today; released counts, packout and dispatch are not verified. Send internally: Steve and Laura, confirm the 250 units by SKU and released lot with Evelyn, finish weighed packout, and bring the heat-protected shipping plan for approval today before dispatch.",
+      "t": "ACT NOW 3: Riri: reconcile the 250-unit packout and dispatch. Laura requested December 1 shipping; that date passed one day ago. Richard's ETA request is seven days old. CRM #86 has no recorded finished-goods quantity or uploaded batch record and destination is unconfirmed; missing records do not prove zero physical stock or no shipment. Released SKU counts and dispatch remain unverified. Send internally: Steve and Laura, show Evelyn the released SKU and lot counts for the 250 units, reconcile yesterday's packout and carrier scans, and bring any unshipped balance with a heat-protected recovery plan for approval today.",
       "hot": true
     }
   ],
   "next": [
-    "Recommendation: Resolve Silk first, then settle Roon’s run decision and Riri’s shipment readiness this morning.",
-    "Scheduled: Three calendar events through Saturday morning; nearest today10:30AM Eastern Enso, tentative. CRM22active,12overdue;1taskdue today and2tomorrow, date-only times unspecified.",
-    "Noise: 37 fresh messages screened out of owner full-body review; lower-ranked backlog remains tracked, not cleared.",
-    "Riri’s same-day fulfillment request displaces Heritage from the top three; Heritage’s December3 decision remains open after your latest offer.",
-    "Outlook/CRM/calendar reviewed. WhatsApp signed out; relink from Aidan’s phone. Older unread/awaiting-reply coverage partial. No operational actions taken."
+    "Recommendation: Resolve Silk first, then get Roon's documented outcome and Riri's actual dispatch evidence this morning.",
+    "Scheduled: Two calendar events through Sunday morning; nearest today, December 2, 10 AM Eastern Unishippers, tentative. Prepare 3–4 existing freight invoices for internal review before that call; no external transmission authorized. CRM 22 active tasks: 13 overdue, two due today, one tomorrow, three December 4, one December 8, two undated. Date-only task times unspecified.",
+    "Noise: 46 fresh inbound messages screened out of owner full-body review; lower-ranked backlog remains tracked, not cleared.",
+    "Riri's passed requested ship date keeps Heritage below the top three; Heritage's December 3 human contract/stock decision remains due tomorrow and is not cleared by Aidan's prior offer.",
+    "Outlook and CRM/calendar reviewed. Older unread coverage partial; awaiting-reply review targeted, not exhaustive. WhatsApp freshly confirmed signed out; relink using Aidan's phone. Existing notification/text pause preserved. No operational messages, purchases, payments, CRM edits or release decisions made by this review."
   ],
   "kb": [],
   "signal": "Protect controlled release and unblock existing QC before buying or promising production.",
   "redflags": [
-    "Luke signed, but microbial/QA disposition and lot-to-shipment reconciliation remain unverified. CRM’s ‘in filling’ note is not release. Aaron and Evelyn need the decision.",
-    "QC request is six days old. Several FSS/LC materials now show Raw, but remaining quarantine, lot matching and actual R7 test completion still need a dated QA/run decision. Ron and Evelyn are needed.",
-    "Richard’s ETA request is six days old. Laura assigned Steve to pack 250 batched/labeled tallow and asked about shipping today; released counts, packout and dispatch are not verified."
+    "November 13 discrepancy is 19 days old, not a contractual overdue calculation. Luke signed; microbial/QA disposition and lot-to-shipment reconciliation remain unverified. CRM Filling & Packaging is not QA release.",
+    "The November 25 QC request is seven days old. December 1's requested run date passed without verified PLL acceptance or outcome; December 4's requested shipment is two days away, not an accepted promise. Some materials are Raw; remaining quarantine, lot matching and R7 test completion remain open.",
+    "Laura requested December 1 shipping; that date passed one day ago. Richard's ETA request is seven days old. CRM #86 has no recorded finished-goods quantity or uploaded batch record and destination is unconfirmed; missing records do not prove zero physical stock or no shipment. Released SKU counts and dispatch remain unverified."
   ],
   "team": [
     {
       "agent": "purchasing",
-      "request_id": "cmd_20261201_0700_et_status",
-      "status": "Revised full bounded report received12:10Z within10min. Sole compactrepair accepted12:09:11Z;5owner-original excerpts notindependentmailbox/CRM/PDFaudit. Rawstatussupersessions preserved; FSSidentities suppliedbyowner. Roon/Riri/Silk/Heritage gatesopen. Nooperationalactions/furtherrepair."
+      "request_id": "cmd_20261202_0700_et_status",
+      "status": "Full bounded revised report received12:10Z within10min of12:04:39Zacceptance;sole anchoredrepair accepted12:08:39Z. Four owner-original excerpts, not independentmailbox/CRM/PDF review. Supplierquotes notlandedcost/stock/buy;Heritage/Silk/Roon/Riri/QCgatesopen. Nooperationalactions/furtherrepair."
     },
     {
       "agent": "email",
-      "request_id": "cmd_20261201_0700_et_status",
-      "status": "Full connectedOutlook reportcompleted12:11:34Z within10min.102freshwindowfullbodiesincludesSent/marketing;386overallnot386fresh.42fresh+38quietexcerpts/7documenttexts.57drafts(40in2026+17older),56unchanged0changedexisting1newblanksubjectnorecipientsignatureonly;actualnewbodyreadbacknotrender/readinessproof. Olderunread50capped/awaitingreplytargetednotexhaustive. Nooperationalactions."
+      "request_id": "cmd_20261202_0700_et_status",
+      "status": "Full connectedOutlook reportcompleted12:11:16Z within10min.65freshallfolderfullbodies includesSent;366overallnotfresh.20fresh+25quietsafeexcerpts/3newdocumenttexts.57drafts40in2026+17olderallfullfetchedunchanged;0changedbodyreadbacks,notrender/readinessproof. Olderunread4buckets50capped/awaitingreplybounded. RAHNquoteandRisilCOA/SDSinspectednotstock/receipt/release. Nooperationalactions."
     }
   ],
   "pipeline": null,
   "pipelineDeals": [],
-  "noise": "37 fresh messages screened out of owner full-body review; lower-ranked backlog remains tracked, not cleared.",
+  "noise": "46 fresh inbound messages screened out of owner full-body review; lower-ranked backlog remains tracked, not cleared.",
   "teamMembers": {
     "aidan": {
       "display_name": "Aidan",
-      "top_task": "Silk — discrepancy unresolved for 18 days",
+      "top_task": "Silk: obtain authorized lot disposition",
       "tasks": [
-        "Silk — discrepancy unresolved for 18 days",
-        "Roon — today’s requested run is not approved",
-        "Riri’s Remedies — verify today’s 250-unit shipment"
+        "Silk: obtain authorized lot disposition",
+        "Roon: verify yesterday's run outcome and remaining release gates",
+        "Riri: reconcile the 250-unit packout and dispatch"
       ],
       "notes": "Supplier costs only. No customer/deal/quote edits or commercial commitments."
     }
   },
   "revenueActions": [
     {
-      "title": "Silk — discrepancy unresolved for 18 days",
-      "why": "Luke signed, but microbial/QA disposition and lot-to-shipment reconciliation remain unverified. CRM’s ‘in filling’ note is not release. Aaron and Evelyn need the decision.",
-      "owner": "Aidan with human Sam, Aaron and Evelyn",
-      "timing": "Today December1 before further fulfillment; November13 discrepancy18calendar days old, not contractual overdue",
+      "title": "Silk: obtain authorized lot disposition",
+      "why": "November 13 discrepancy is 19 days old, not a contractual overdue calculation. Luke signed; microbial/QA disposition and lot-to-shipment reconciliation remain unverified. CRM Filling & Packaging is not QA release.",
+      "owner": "Aidan → Aaron/Evelyn with human Sam",
+      "timing": "Today, December 2; before further fulfillment",
       "send": "Aaron and Evelyn, reconcile both Silk lots, microbial results, batch records and shipments with Sam today, and record the authorized disposition before further fulfillment.",
       "est_value": "UNVERIFIED",
       "value": "Operational continuity"
     },
     {
-      "title": "Roon — today’s requested run is not approved",
-      "why": "QC request is six days old. Several FSS/LC materials now show Raw, but remaining quarantine, lot matching and actual R7 test completion still need a dated QA/run decision. Ron and Evelyn are needed.",
-      "owner": "Aidan with Ron, Evelyn, Aaron and human Sam",
-      "timing": "Today December1 before any run commitment; November25 QCrequest sixdays old, no accepted run date",
-      "send": "Ron and Evelyn, bring the remaining QC lots and actual R7 test dates/results to Aaron and Sam this morning for a documented run decision before committing production.",
+      "title": "Roon: verify yesterday's run outcome and remaining release gates",
+      "why": "The November 25 QC request is seven days old. December 1's requested run date passed without verified PLL acceptance or outcome; December 4's requested shipment is two days away, not an accepted promise. Some materials are Raw; remaining quarantine, lot matching and R7 test completion remain open.",
+      "owner": "Aidan → Ron/Evelyn/Aaron with human Sam",
+      "timing": "Today, December 2; before any run or ship commitment",
+      "send": "Ron and Evelyn, bring the actual December 1 run status, R7 test dates/results and remaining QC lots to Aaron and Sam this morning for a documented production and shipment decision.",
       "est_value": "UNVERIFIED",
       "value": "Operational continuity"
     },
     {
-      "title": "Riri’s Remedies — verify today’s 250-unit shipment",
-      "why": "Richard’s ETA request is six days old. Laura assigned Steve to pack 250 batched/labeled tallow and asked about shipping today; released counts, packout and dispatch are not verified.",
-      "owner": "Aidan with Steve, Laura and Evelyn",
-      "timing": "Today December1 requested shipping, not accepted deadline; customerETArequestNovember25 sixdays old",
-      "send": "Steve and Laura, confirm the 250 units by SKU and released lot with Evelyn, finish weighed packout, and bring the heat-protected shipping plan for approval today before dispatch.",
+      "title": "Riri: reconcile the 250-unit packout and dispatch",
+      "why": "Laura requested December 1 shipping; that date passed one day ago. Richard's ETA request is seven days old. CRM #86 has no recorded finished-goods quantity or uploaded batch record and destination is unconfirmed; missing records do not prove zero physical stock or no shipment. Released SKU counts and dispatch remain unverified.",
+      "owner": "Aidan → Steve/Laura/Evelyn",
+      "timing": "Today, December 2; recover missed requested ship date",
+      "send": "Steve and Laura, show Evelyn the released SKU and lot counts for the 250 units, reconcile yesterday's packout and carrier scans, and bring any unshipped balance with a heat-protected recovery plan for approval today.",
       "est_value": "UNVERIFIED",
       "value": "Operational continuity"
     }
@@ -92,41 +92,41 @@
   "topTasks": [
     {
       "rank": 1,
-      "title": "Silk — discrepancy unresolved for 18 days",
-      "why": "Luke signed, but microbial/QA disposition and lot-to-shipment reconciliation remain unverified. CRM’s ‘in filling’ note is not release. Aaron and Evelyn need the decision.",
-      "owner": "Aidan with human Sam, Aaron and Evelyn",
-      "due": "Today December1 before further fulfillment; November13 discrepancy18calendar days old, not contractual overdue",
+      "title": "Silk: obtain authorized lot disposition",
+      "why": "November 13 discrepancy is 19 days old, not a contractual overdue calculation. Luke signed; microbial/QA disposition and lot-to-shipment reconciliation remain unverified. CRM Filling & Packaging is not QA release.",
+      "owner": "Aidan → Aaron/Evelyn with human Sam",
+      "due": "Today, December 2; before further fulfillment",
       "priority": "high",
       "revenue": "Operational continuity"
     },
     {
       "rank": 2,
-      "title": "Roon — today’s requested run is not approved",
-      "why": "QC request is six days old. Several FSS/LC materials now show Raw, but remaining quarantine, lot matching and actual R7 test completion still need a dated QA/run decision. Ron and Evelyn are needed.",
-      "owner": "Aidan with Ron, Evelyn, Aaron and human Sam",
-      "due": "Today December1 before any run commitment; November25 QCrequest sixdays old, no accepted run date",
+      "title": "Roon: verify yesterday's run outcome and remaining release gates",
+      "why": "The November 25 QC request is seven days old. December 1's requested run date passed without verified PLL acceptance or outcome; December 4's requested shipment is two days away, not an accepted promise. Some materials are Raw; remaining quarantine, lot matching and R7 test completion remain open.",
+      "owner": "Aidan → Ron/Evelyn/Aaron with human Sam",
+      "due": "Today, December 2; before any run or ship commitment",
       "priority": "high",
       "revenue": "Operational continuity"
     },
     {
       "rank": 3,
-      "title": "Riri’s Remedies — verify today’s 250-unit shipment",
-      "why": "Richard’s ETA request is six days old. Laura assigned Steve to pack 250 batched/labeled tallow and asked about shipping today; released counts, packout and dispatch are not verified.",
-      "owner": "Aidan with Steve, Laura and Evelyn",
-      "due": "Today December1 requested shipping, not accepted deadline; customerETArequestNovember25 sixdays old",
+      "title": "Riri: reconcile the 250-unit packout and dispatch",
+      "why": "Laura requested December 1 shipping; that date passed one day ago. Richard's ETA request is seven days old. CRM #86 has no recorded finished-goods quantity or uploaded batch record and destination is unconfirmed; missing records do not prove zero physical stock or no shipment. Released SKU counts and dispatch remain unverified.",
+      "owner": "Aidan → Steve/Laura/Evelyn",
+      "due": "Today, December 2; recover missed requested ship date",
       "priority": "high",
       "revenue": "Operational continuity"
     }
   ],
   "pipelineStat": {
-    "note": "Three calendar events through Saturday morning; nearest today10:30AM Eastern Enso, tentative. CRM22active,12overdue;1taskdue today and2tomorrow, date-only times unspecified.",
+    "note": "Two calendar events through Sunday morning; nearest today, December 2, 10 AM Eastern Unishippers, tentative. Prepare 3–4 existing freight invoices for internal review before that call; no external transmission authorized. CRM 22 active tasks: 13 overdue, two due today, one tomorrow, three December 4, one December 8, two undated. Date-only task times unspecified.",
     "open_purchase_orders": null,
     "open_purchase_orders_value": "UNVERIFIED",
     "long_lead_items": [],
     "unverified_raw_material_prices": [],
     "overdue_purchasing_tasks": [],
     "suppliers_awaiting_response": "UNVERIFIED",
-    "last_verified": "2026-12-01T12:14:31.558Z"
+    "last_verified": "2026-12-02T12:13:48.143Z"
   },
   "purchasingIntelligence": null
 }
