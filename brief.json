@@ -1,59 +1,59 @@
 {
-  "date": "2026-12-05",
-  "ts": "2026-12-05T12:09:18.535Z",
+  "date": "2026-12-06",
+  "ts": "2026-12-06T12:09:47.416Z",
   "brief": [
     {
-      "t": "START HERE: Call Aaron and Evelyn; get Silk's two-lot QA disposition recorded with human Sam before further fulfillment.",
+      "t": "START HERE: Call Aaron and Evelyn with human Sam to confirm containment and obtain Silk's authorized two-lot disposition before further fulfillment.",
       "hot": true
     },
     {
-      "t": "ACT NOW 1: Silk: establish authorized lot disposition. The November 13 discrepancy is 22 days old. Microbial results, batch reconciliation and shipment trace remain unverified; signatures are not release. Production and fulfillment need the QA decision. Send internally: Aaron and Evelyn, reconcile both Silk lots, required microbial results, batch records and shipment trace with Sam today, then record the authorized disposition before further fulfillment.",
+      "t": "ACT NOW 1: Silk: establish authorized lot disposition. The November 13 discrepancy is 23 days old, not a contractual-overdue calculation. QA and fulfillment still need verified microbial results, batch reconciliation and shipment trace; signatures and CRM stages are not release. Owner: Aidan → Aaron/Evelyn and human Sam. Due: Today December 6, before further fulfillment. Suggested internal message (not sent): Aaron and Evelyn, confirm containment and reconcile Silk lots 1110128 and 1111128, microbial results, batch records and shipment trace with Sam today, then record the authorized disposition before further fulfillment.",
       "hot": true
     },
     {
-      "t": "ACT NOW 2: Roon: verify yesterday's shipment and the actual next run. Josh's reported Friday bridge shipment is one day past; actual release and carrier acceptance are unverified. CRM #102 is now Filling & Packaging; new #104 schedules 5,000 by title for December 8, not automatically the reported 10K. Both show 0/7 preflight. Josh and production need the reconciled plan. Send internally: Ron, Aaron and Evelyn, bring yesterday's Roon lot release, packed count and carrier scans, reconcile #102/#104 to the accepted run quantity and tests, and verify Estogel movement today.",
+      "t": "ACT NOW 2: IPFS: resolve today's insurance condition. The earliest unresolved conditional cure is TODAY at 5 PM Central / 6 PM Eastern. It is not yet overdue; later December 7/13 notices do not prove an extension, cancellation or continued coverage. Finance must reconcile applicability and existing payments. Owner: Aidan → human Finance; unresolved operational exposure → human Sam. Due: Before December 6, 5 PM Central / 6 PM Eastern. Suggested internal message (not sent): Finance, reconcile the IPFS notices and existing payment application now, and confirm the operative amount, deadline and written coverage status before 5 PM Central today; do not pay twice.",
       "hot": true
     },
     {
-      "t": "ACT NOW 3: IPFS: reconcile coverage before tomorrow's condition. The earliest unresolved conditional cure is December 6 at 5 PM Central / 6 PM Eastern. It is not overdue; later notices do not prove an extension or cancellation. Finance's authoritative reconciliation is needed, not another payment. Send internally: Finance, compare the IPFS notices and existing payment application today, then confirm the operative deadline, balance and written coverage status before Sunday at 5 PM Central; do not pay twice.",
+      "t": "ACT NOW 3: Talova: trace the reported 700-unit backorder. Marcello's December 5 report says 500 Coco and 200 Citrus remain unshipped and sold out/backordered. The fresh report is one calendar day old; exact contractual lateness is unverified. Fulfillment and Marcello need SKU-level lot release and carrier evidence, not label creation or CRM-stage inference. Owner: Aidan → warehouse/fulfillment and Evelyn; commitment → human Sam. Due: Today December 6; establish an authorized recovery plan before promising dispatch. Suggested internal message (not sent): Warehouse and Evelyn, reconcile Marcello's 500 Coco and 200 Citrus against the existing FBA files, released lots, packed counts and carrier scans today, then bring Sam the verified dispatch status and recovery date.",
       "hot": true
     }
   ],
   "next": [
-    "Recommendation: Close Silk's disposition first, verify Roon's actual fulfillment, and get Finance's IPFS determination today.",
-    "Scheduled: 3 tentative calendar events within 96 hours; nearest December 7 at 9:30 AM Eastern. CRM: 20 active tasks, 15 overdue, 3 next week and 2 undated; no tasks due inside 48 hours under the date-only 9 AM convention.",
-    "Noise: 30 fresh inbox messages screened out of owner full-body review; lower-ranked gates retained, not cleared.",
-    "IPFS's approaching condition replaces yesterday's Ecolab travel decision in the top three: the onsite visit was cancelled; its proposed Teams alternative is not scheduled. Other lower-ranked work remains open, not cleared.",
-    "Sources: Outlook, direct CRM, calendar and both lane reports. Older unread/awaiting-reply coverage is bounded. WhatsApp is signed out: relink using Aidan's phone; texting pause preserved. No operational sends, purchases, payments, bookings, CRM edits or releases made. Proposed internal owners are not accepted assignments."
+    "Recommendation: Confirm Silk containment first, get Finance's IPFS determination before today's condition, then reconcile Talova's reported backorder.",
+    "Scheduled: 3 tentative calendar events within 96 hours; nearest December 7 at 9:30 AM Eastern. CRM: 20 active tasks, 15 overdue, 1 due inside 48 hours (December 7), 2 later and 2 undated.",
+    "Noise: 13 other fresh inbox items screened by owner; not all irrelevant. Lower-ranked open gates retained, not cleared.",
+    "Talova's fresh sold-out/backorder report displaces Roon from the top three, not from follow-through; today's IPFS condition remains time-critical. Lower-ranked work is not cleared.",
+    "Sources: owner Outlook 18 inbox plus 1 Sent; independent Email 371 complete bodies, 19 fresh including 1 Sent, zero retrieval errors (overlapping, not additive). All 57 complete saved drafts unchanged, not rendering or send-readiness proof. Four older-unread buckets capped at 50: older unread/awaiting-reply coverage nonexhaustive. Direct CRM and calendar reviewed. Both lane reports returned before the original deadline; Purchasing local isolation was not a global outage. Email text/XML-inspected Talova one PDF and one XLSX: seven 100-unit cartons support the 200 Citrus/500 Coco plan, not QA release, current label validity or carrier acceptance. WhatsApp signed out: relink using Aidan's phone; texting pause preserved. No operational sends, purchases, payments, bookings, CRM edits or releases. Proposed owners are not accepted assignments or proof of human escalation receipt."
   ],
   "kb": [],
   "signal": "Protect controlled lot release, verify sold-job fulfillment and resolve the approaching insurance condition.",
   "redflags": [
-    "The November 13 discrepancy is 22 days old. Microbial results, batch reconciliation and shipment trace remain unverified; signatures are not release. Production and fulfillment need the QA decision.",
-    "Josh's reported Friday bridge shipment is one day past; actual release and carrier acceptance are unverified. CRM #102 is now Filling & Packaging; new #104 schedules 5,000 by title for December 8, not automatically the reported 10K. Both show 0/7 preflight. Josh and production need the reconciled plan.",
-    "The earliest unresolved conditional cure is December 6 at 5 PM Central / 6 PM Eastern. It is not overdue; later notices do not prove an extension or cancellation. Finance's authoritative reconciliation is needed, not another payment."
+    "The November 13 discrepancy is 23 days old, not a contractual-overdue calculation. QA and fulfillment still need verified microbial results, batch reconciliation and shipment trace; signatures and CRM stages are not release.",
+    "The earliest unresolved conditional cure is TODAY at 5 PM Central / 6 PM Eastern. It is not yet overdue; later December 7/13 notices do not prove an extension, cancellation or continued coverage. Finance must reconcile applicability and existing payments.",
+    "Marcello's December 5 report says 500 Coco and 200 Citrus remain unshipped and sold out/backordered. The fresh report is one calendar day old; exact contractual lateness is unverified. Fulfillment and Marcello need SKU-level lot release and carrier evidence, not label creation or CRM-stage inference."
   ],
   "team": [
     {
-      "agent": "purchasing",
-      "status": "Full revised report received before original 12:13:34Z deadline after sole anchored repair; collection closed. Independent source access locally isolated, not a global outage. Changed owner originals and fresh CRM explicitly attributed; no further repair or polling."
+      "name": "Purchasing",
+      "status": "Full revised report after sole anchored repair, before original deadline; collection closed. Owner-source attribution and local isolation explicit; no further dispatch or polling."
     },
     {
-      "agent": "email",
-      "status": "Substantive return completed 12:07:18.293Z, before original 12:13:34Z deadline. 57 fresh full bodies including four Sent; 404 overall bodies, nonadditive to owner counts. All 57 complete saved draft bodies unchanged. Older unread/awaiting-reply bounded; one new packing slip text-inspected."
+      "name": "Email",
+      "status": "Completed 12:07:03.690Z before original 12:13:26Z deadline. Independent Outlook and Talova PDF/XLSX inspection complete; 57 complete saved draft bodies unchanged."
     }
   ],
   "pipeline": null,
   "pipelineDeals": [],
-  "noise": "30 fresh inbox messages screened out of owner full-body review; lower-ranked gates retained, not cleared.",
+  "noise": "13 other fresh inbox items screened by owner; not all irrelevant. Lower-ranked open gates retained, not cleared.",
   "teamMembers": {
     "aidan": {
       "display_name": "Aidan",
       "top_task": "Silk: establish authorized lot disposition",
       "tasks": [
         "Silk: establish authorized lot disposition",
-        "Roon: verify yesterday's shipment and the actual next run",
-        "IPFS: reconcile coverage before tomorrow's condition"
+        "IPFS: resolve today's insurance condition",
+        "Talova: trace the reported 700-unit backorder"
       ],
       "notes": "Supplier costs only. No commercial commitments or customer/deal/quote edits."
     }
@@ -61,28 +61,28 @@
   "revenueActions": [
     {
       "title": "Silk: establish authorized lot disposition",
-      "why": "The November 13 discrepancy is 22 days old. Microbial results, batch reconciliation and shipment trace remain unverified; signatures are not release. Production and fulfillment need the QA decision.",
+      "why": "The November 13 discrepancy is 23 days old, not a contractual-overdue calculation. QA and fulfillment still need verified microbial results, batch reconciliation and shipment trace; signatures and CRM stages are not release.",
       "owner": "Aidan → Aaron/Evelyn and human Sam",
-      "timing": "Today December 5, before further fulfillment; age is not a contractual overdue calculation",
-      "send": "Aaron and Evelyn, reconcile both Silk lots, required microbial results, batch records and shipment trace with Sam today, then record the authorized disposition before further fulfillment.",
+      "timing": "Today December 6, before further fulfillment",
+      "send": "Aaron and Evelyn, confirm containment and reconcile Silk lots 1110128 and 1111128, microbial results, batch records and shipment trace with Sam today, then record the authorized disposition before further fulfillment.",
       "est_value": "UNVERIFIED",
       "value": "Operational continuity"
     },
     {
-      "title": "Roon: verify yesterday's shipment and the actual next run",
-      "why": "Josh's reported Friday bridge shipment is one day past; actual release and carrier acceptance are unverified. CRM #102 is now Filling & Packaging; new #104 schedules 5,000 by title for December 8, not automatically the reported 10K. Both show 0/7 preflight. Josh and production need the reconciled plan.",
-      "owner": "Aidan → Ron/Aaron/Evelyn/logistics; commercial decisions → human Sam",
-      "timing": "Today December 5; before dispatch or renewed customer promises",
-      "send": "Ron, Aaron and Evelyn, bring yesterday's Roon lot release, packed count and carrier scans, reconcile #102/#104 to the accepted run quantity and tests, and verify Estogel movement today.",
-      "est_value": "UNVERIFIED",
-      "value": "Operational continuity"
-    },
-    {
-      "title": "IPFS: reconcile coverage before tomorrow's condition",
-      "why": "The earliest unresolved conditional cure is December 6 at 5 PM Central / 6 PM Eastern. It is not overdue; later notices do not prove an extension or cancellation. Finance's authoritative reconciliation is needed, not another payment.",
+      "title": "IPFS: resolve today's insurance condition",
+      "why": "The earliest unresolved conditional cure is TODAY at 5 PM Central / 6 PM Eastern. It is not yet overdue; later December 7/13 notices do not prove an extension, cancellation or continued coverage. Finance must reconcile applicability and existing payments.",
       "owner": "Aidan → human Finance; unresolved operational exposure → human Sam",
-      "timing": "Reconcile today December 5, before December 6 at 5 PM Central",
-      "send": "Finance, compare the IPFS notices and existing payment application today, then confirm the operative deadline, balance and written coverage status before Sunday at 5 PM Central; do not pay twice.",
+      "timing": "Before December 6, 5 PM Central / 6 PM Eastern",
+      "send": "Finance, reconcile the IPFS notices and existing payment application now, and confirm the operative amount, deadline and written coverage status before 5 PM Central today; do not pay twice.",
+      "est_value": "UNVERIFIED",
+      "value": "Operational continuity"
+    },
+    {
+      "title": "Talova: trace the reported 700-unit backorder",
+      "why": "Marcello's December 5 report says 500 Coco and 200 Citrus remain unshipped and sold out/backordered. The fresh report is one calendar day old; exact contractual lateness is unverified. Fulfillment and Marcello need SKU-level lot release and carrier evidence, not label creation or CRM-stage inference.",
+      "owner": "Aidan → warehouse/fulfillment and Evelyn; commitment → human Sam",
+      "timing": "Today December 6; establish an authorized recovery plan before promising dispatch",
+      "send": "Warehouse and Evelyn, reconcile Marcello's 500 Coco and 200 Citrus against the existing FBA files, released lots, packed counts and carrier scans today, then bring Sam the verified dispatch status and recovery date.",
       "est_value": "UNVERIFIED",
       "value": "Operational continuity"
     }
@@ -91,40 +91,40 @@
     {
       "rank": 1,
       "title": "Silk: establish authorized lot disposition",
-      "why": "The November 13 discrepancy is 22 days old. Microbial results, batch reconciliation and shipment trace remain unverified; signatures are not release. Production and fulfillment need the QA decision.",
+      "why": "The November 13 discrepancy is 23 days old, not a contractual-overdue calculation. QA and fulfillment still need verified microbial results, batch reconciliation and shipment trace; signatures and CRM stages are not release.",
       "owner": "Aidan → Aaron/Evelyn and human Sam",
-      "due": "Today December 5, before further fulfillment; age is not a contractual overdue calculation",
+      "due": "Today December 6, before further fulfillment",
       "priority": "high",
       "revenue": "Operational continuity"
     },
     {
       "rank": 2,
-      "title": "Roon: verify yesterday's shipment and the actual next run",
-      "why": "Josh's reported Friday bridge shipment is one day past; actual release and carrier acceptance are unverified. CRM #102 is now Filling & Packaging; new #104 schedules 5,000 by title for December 8, not automatically the reported 10K. Both show 0/7 preflight. Josh and production need the reconciled plan.",
-      "owner": "Aidan → Ron/Aaron/Evelyn/logistics; commercial decisions → human Sam",
-      "due": "Today December 5; before dispatch or renewed customer promises",
+      "title": "IPFS: resolve today's insurance condition",
+      "why": "The earliest unresolved conditional cure is TODAY at 5 PM Central / 6 PM Eastern. It is not yet overdue; later December 7/13 notices do not prove an extension, cancellation or continued coverage. Finance must reconcile applicability and existing payments.",
+      "owner": "Aidan → human Finance; unresolved operational exposure → human Sam",
+      "due": "Before December 6, 5 PM Central / 6 PM Eastern",
       "priority": "high",
       "revenue": "Operational continuity"
     },
     {
       "rank": 3,
-      "title": "IPFS: reconcile coverage before tomorrow's condition",
-      "why": "The earliest unresolved conditional cure is December 6 at 5 PM Central / 6 PM Eastern. It is not overdue; later notices do not prove an extension or cancellation. Finance's authoritative reconciliation is needed, not another payment.",
-      "owner": "Aidan → human Finance; unresolved operational exposure → human Sam",
-      "due": "Reconcile today December 5, before December 6 at 5 PM Central",
+      "title": "Talova: trace the reported 700-unit backorder",
+      "why": "Marcello's December 5 report says 500 Coco and 200 Citrus remain unshipped and sold out/backordered. The fresh report is one calendar day old; exact contractual lateness is unverified. Fulfillment and Marcello need SKU-level lot release and carrier evidence, not label creation or CRM-stage inference.",
+      "owner": "Aidan → warehouse/fulfillment and Evelyn; commitment → human Sam",
+      "due": "Today December 6; establish an authorized recovery plan before promising dispatch",
       "priority": "high",
       "revenue": "Operational continuity"
     }
   ],
   "pipelineStat": {
-    "note": "3 tentative calendar events within 96 hours; nearest December 7 at 9:30 AM Eastern. CRM: 20 active tasks, 15 overdue, 3 next week and 2 undated; no tasks due inside 48 hours under the date-only 9 AM convention.",
+    "note": "3 tentative calendar events within 96 hours; nearest December 7 at 9:30 AM Eastern. CRM: 20 active tasks, 15 overdue, 1 due inside 48 hours (December 7), 2 later and 2 undated.",
     "open_purchase_orders": null,
     "open_purchase_orders_value": "UNVERIFIED",
     "long_lead_items": [],
     "unverified_raw_material_prices": [],
     "overdue_purchasing_tasks": [],
     "suppliers_awaiting_response": "UNVERIFIED",
-    "last_verified": "2026-12-05T12:09:18.535Z"
+    "last_verified": "2026-12-06T12:09:47.416Z"
   },
   "purchasingIntelligence": null
 }
