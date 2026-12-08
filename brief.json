@@ -1,88 +1,88 @@
 {
-  "date": "2026-12-07",
-  "ts": "2026-12-07T12:10:11.163Z",
+  "date": "2026-12-08",
+  "ts": "2026-12-08T12:09:17.325Z",
   "brief": [
     {
-      "t": "START HERE: Call Aaron and Evelyn with human Sam to confirm containment and obtain Silk's authorized two-lot disposition before further fulfillment.",
+      "t": "START HERE: Call Aaron and Evelyn with human Sam to confirm Silk containment and obtain the controlled two-lot disposition before further fulfillment.",
       "hot": true
     },
     {
-      "t": "ACT NOW 1: Silk: establish authorized lot disposition. QA and fulfillment still need controlled microbial results, reconciled batch records and shipment trace. The November 13 discrepancy is 24 days old, not a contractual-overdue calculation; signatures and CRM stages do not establish release. Owner: Aidan → Aaron/Evelyn and human Sam. Due: Today December 7, before further fulfillment. Suggested internal message (not sent): Aaron and Evelyn, confirm containment and reconcile Silk lots 1110128 and 1111128, microbial results, batch records and shipment trace with Sam today, then record the authorized disposition before further fulfillment.",
+      "t": "ACT NOW 1: Silk: obtain authorized lot-specific disposition. QA and fulfillment still need controlled microbial results, reconciled batch records and shipment trace for lots 1110128 and 1111128. The November 13 discrepancy is 25 days old, not a contractual-overdue measure; signatures and CRM stages do not establish release. Owner: Aidan → Aaron/Evelyn and human Sam. Due: Today December 8, before further fulfillment. Suggested internal message (not sent): Aaron and Evelyn, put Silk lots 1110128 and 1111128, microbial results, batch records and shipment trace in front of Sam today, confirm containment and record the authorized lot-specific disposition before further fulfillment.",
       "hot": true
     },
     {
-      "t": "ACT NOW 2: IPFS: establish current coverage after yesterday's condition. Finance's written disposition is missing. The earliest unresolved condition passed yesterday December 6 at 5 PM Central / 6 PM Eastern; that is not proof of cancellation, unpaid balance or an extension to December 7/13. Owner: Aidan → human Finance; unresolved operational exposure → human Sam. Due: Now December 7; one calendar day after the earliest unresolved condition. Suggested internal message (not sent): Finance, reconcile the IPFS notices and existing payment application now, and obtain written current coverage, operative cure amount and deadline from the authorized insurer or broker without paying twice.",
+      "t": "ACT NOW 2: IPFS: establish written current coverage. Human Finance's verified disposition is missing. The earliest unresolved condition passed December 6 at 5 PM Central / 6 PM Eastern, two calendar days ago; cancellation, settlement and any extension remain unverified. The new COI request does not establish coverage. Owner: Aidan → human Finance; unresolved operational exposure → human Sam. Due: Now December 8; two calendar days after earliest unresolved condition. Suggested internal message (not sent): Finance, reconcile the operative IPFS notices and existing payment application now, and obtain written current coverage, applicable cure amount and deadline from the authorized insurer or broker without paying twice.",
       "hot": true
     },
     {
-      "t": "ACT NOW 3: Heritage: verify today's promised shipment. Joseph is waiting on the shipment Aidan promised for Monday December 7 after acknowledging payment. Due today, not yet overdue this morning; released counts, packout and carrier acceptance remain unverified, and residual tallow is disputed. Owner: Aidan → warehouse/QA and human Sam; stock/title reconciliation → authorized Finance/legal owner. Due: Today December 7, before carrier cutoff; obtain the actual cutoff rather than assuming one. Suggested internal message (not sent): Warehouse and QA, verify Heritage's released quantity, packed count and carrier plan for today's promised shipment, and bring Sam the evidence and any blocker before cutoff while reconciling the disputed remaining stock separately.",
+      "t": "ACT NOW 3: SOCRI: resolve the payment trace and firm shipping date. Barbara's December 7 original reports funds still uncredited and bank investigation; Aidan's existing Sent requested a firm ship date by EOD December 7, one day ago. A supplier-accepted date and actual movement remain unverified; this is not proof the transfer failed or no reply exists elsewhere. Owner: Aidan → human Finance/Purchasing and human Sam for sold-job risk. Due: Today December 8; requested answer date passed one day ago. Suggested internal message (not sent): Finance and Purchasing, reconcile SOCRI's existing transfer and proforma 281 with Barbara's latest report, check for the shipping answer I requested yesterday, and bring Sam the verified blocker and origin-specific dispatch plan today without another payment or duplicate chase.",
       "hot": true
     }
   ],
   "next": [
-    "Recommendation: Confirm Silk containment first, obtain Finance's written IPFS coverage determination, then verify Heritage's promised shipment before today's actual carrier cutoff.",
-    "Scheduled: 5 tentative calendar entries within 96 hours; nearest TODAY December 7 at 9:30 AM Eastern. CRM: 20 active tasks, 15 overdue, 1 due today, 2 later and 2 undated. Calendar status is not acceptance.",
-    "Noise: 18 other fresh inbox previews screened and suppressed. Lower-ranked operational exceptions remain open, not cleared.",
-    "Heritage's explicit shipment commitment due today displaces Talova from the top three; Talova's reported 700-unit backorder remains unresolved, not downgraded to noise.",
-    "Sources: owner Outlook 23 fresh inbox previews (15/8 uncapped), 5 selected complete bodies and 0 fresh Sent; independent Email 377 complete bodies, 23 exact fresh non-drafts, 0 exact fresh Sent, zero retrieval errors (overlapping, not additive). All 57 complete saved draft bodies unchanged versus December 6, not rendering or send-readiness proof. Four older-unread buckets capped at 50: older unread/awaiting-reply coverage nonexhaustive. Direct CRM and calendar reviewed. Both lane reviews completed before original 12:14:48Z deadlines; Purchasing used one anchored repair and explicit attributed owner sources because its local access was isolated, not a global Outlook outage. No unchanged attachment re-audits. WhatsApp freshly QR signed out: relink using Aidan's own phone; texting pause preserved. No operational sends, draft edits, purchases, payments, bookings, CRM edits or releases. Proposed owners are not accepted assignments or proof of human escalation receipt."
+    "Recommendation: Confirm Silk containment first, obtain Finance's written IPFS coverage determination, then resolve SOCRI's existing payment trace and dispatch plan with human Sam.",
+    "Scheduled: 3 tentative calendar entries within 96 hours; nearest TODAY December 8 at 10:30 AM Eastern. One dated CRM task due December 9; calendar entries are not accepted plans.",
+    "Noise: 38 fresh non-displacing messages suppressed; lower-ranked operational exceptions remain open, not cleared.",
+    "SOCRI's fresh supplier-bank report and passed shipping-answer request displace Heritage from the top three. Heritage's December 7 shipment promise is now one day past; dispatch remains unverified, not proven missed, and its stock dispute remains open.",
+    "Sources: owner Outlook 58 fresh inbox previews, 21 selected complete originals including 3 Sent, zero errors; independent Email 390 complete bodies, 58 exact fresh Inbox + 3 Sent, zero errors. Counts overlap, not additive. All 57 current draft bodies reviewed: 54 unchanged, 2 raw-HTML changes with apparently unchanged visible wording, 1 new unsent reply; 1 prior blank draft absent, disposition unknown. New HEIREE draft is not approval-ready: supplier disclosure, meeting and commercial language require human Sam review; no send or hold-flag edit performed. Four older-unread searches capped at 50: historical unread/awaiting-reply coverage nonexhaustive. Both lane reviews completed before original 12:13:19Z deadlines; collection closed 12:08:49.695Z after sole anchored Purchasing repair. Purchasing local isolation is not global Outlook outage; source attribution explicit. Direct CRM/calendar reviewed; stages are not release or shipment. WhatsApp freshly QR signed out, unread not reviewed; relink using Aidan's own phone. No operational sends, draft edits, purchases, payments, bookings, CRM edits or releases. Suggested messages not sent; proposed human owners are not accepted assignments."
   ],
   "kb": [],
-  "signal": "Protect controlled lot release, establish current insurance coverage and verify today’s committed shipment.",
+  "signal": "Protect controlled lot release, establish current insurance coverage and recover urgent supplier fulfillment.",
   "redflags": [
-    "QA and fulfillment still need controlled microbial results, reconciled batch records and shipment trace. The November 13 discrepancy is 24 days old, not a contractual-overdue calculation; signatures and CRM stages do not establish release.",
-    "Finance's written disposition is missing. The earliest unresolved condition passed yesterday December 6 at 5 PM Central / 6 PM Eastern; that is not proof of cancellation, unpaid balance or an extension to December 7/13.",
-    "Joseph is waiting on the shipment Aidan promised for Monday December 7 after acknowledging payment. Due today, not yet overdue this morning; released counts, packout and carrier acceptance remain unverified, and residual tallow is disputed."
+    "QA and fulfillment still need controlled microbial results, reconciled batch records and shipment trace for lots 1110128 and 1111128. The November 13 discrepancy is 25 days old, not a contractual-overdue measure; signatures and CRM stages do not establish release.",
+    "Human Finance's verified disposition is missing. The earliest unresolved condition passed December 6 at 5 PM Central / 6 PM Eastern, two calendar days ago; cancellation, settlement and any extension remain unverified. The new COI request does not establish coverage.",
+    "Barbara's December 7 original reports funds still uncredited and bank investigation; Aidan's existing Sent requested a firm ship date by EOD December 7, one day ago. A supplier-accepted date and actual movement remain unverified; this is not proof the transfer failed or no reply exists elsewhere."
   ],
   "team": [
     {
       "name": "Purchasing",
-      "status": "Full revised report after sole anchored repair; collection closed 12:09:37.709Z, before original 12:14:48.502Z deadline. Local isolation and owner-source attribution explicit. #104 formula linked/project unassigned correction preserved; no further dispatch or polling."
+      "status": "Full revised report after sole anchored repair. Collection closed 12:08:49.695Z, before original 12:13:19.517Z deadline. Lane-local isolation; four owner-fetched safe originals and fresh CRM attributed, not independent verification. No further polling or dispatch."
     },
     {
       "name": "Email",
-      "status": "Completed 12:08:07.851Z before original 12:14:48.704Z deadline. Independent Outlook: 377 complete bodies, 23 exact fresh, 0 exact fresh Sent, zero errors; 57 complete saved drafts unchanged. Older-unread coverage nonexhaustive; no unchanged attachment re-audits."
+      "status": "Completed 12:07:26.320Z before original 12:13:19.621Z deadline. Independent Aidan Outlook: 390 complete bodies, 58 fresh Inbox + 3 Sent, zero errors; all 57 current draft bodies reviewed, 54 unchanged/2 markup changes/1 new, 1 prior ID absent. Older-unread coverage nonexhaustive."
     }
   ],
   "pipeline": null,
   "pipelineDeals": [],
-  "noise": "18 other fresh inbox previews screened and suppressed. Lower-ranked operational exceptions remain open, not cleared.",
+  "noise": "38 fresh non-displacing messages suppressed; lower-ranked operational exceptions remain open, not cleared.",
   "teamMembers": {
     "aidan": {
       "display_name": "Aidan",
-      "top_task": "Silk: establish authorized lot disposition",
+      "top_task": "Silk: obtain authorized lot-specific disposition",
       "tasks": [
-        "Silk: establish authorized lot disposition",
-        "IPFS: establish current coverage after yesterday's condition",
-        "Heritage: verify today's promised shipment"
+        "Silk: obtain authorized lot-specific disposition",
+        "IPFS: establish written current coverage",
+        "SOCRI: resolve the payment trace and firm shipping date"
       ],
       "notes": "Supplier costs only. No commercial commitments or customer/deal/quote edits."
     }
   },
   "revenueActions": [
     {
-      "title": "Silk: establish authorized lot disposition",
-      "why": "QA and fulfillment still need controlled microbial results, reconciled batch records and shipment trace. The November 13 discrepancy is 24 days old, not a contractual-overdue calculation; signatures and CRM stages do not establish release.",
+      "title": "Silk: obtain authorized lot-specific disposition",
+      "why": "QA and fulfillment still need controlled microbial results, reconciled batch records and shipment trace for lots 1110128 and 1111128. The November 13 discrepancy is 25 days old, not a contractual-overdue measure; signatures and CRM stages do not establish release.",
       "owner": "Aidan → Aaron/Evelyn and human Sam",
-      "timing": "Today December 7, before further fulfillment",
-      "send": "Aaron and Evelyn, confirm containment and reconcile Silk lots 1110128 and 1111128, microbial results, batch records and shipment trace with Sam today, then record the authorized disposition before further fulfillment.",
+      "timing": "Today December 8, before further fulfillment",
+      "send": "Aaron and Evelyn, put Silk lots 1110128 and 1111128, microbial results, batch records and shipment trace in front of Sam today, confirm containment and record the authorized lot-specific disposition before further fulfillment.",
       "est_value": "UNVERIFIED",
       "value": "Operational continuity"
     },
     {
-      "title": "IPFS: establish current coverage after yesterday's condition",
-      "why": "Finance's written disposition is missing. The earliest unresolved condition passed yesterday December 6 at 5 PM Central / 6 PM Eastern; that is not proof of cancellation, unpaid balance or an extension to December 7/13.",
+      "title": "IPFS: establish written current coverage",
+      "why": "Human Finance's verified disposition is missing. The earliest unresolved condition passed December 6 at 5 PM Central / 6 PM Eastern, two calendar days ago; cancellation, settlement and any extension remain unverified. The new COI request does not establish coverage.",
       "owner": "Aidan → human Finance; unresolved operational exposure → human Sam",
-      "timing": "Now December 7; one calendar day after the earliest unresolved condition",
-      "send": "Finance, reconcile the IPFS notices and existing payment application now, and obtain written current coverage, operative cure amount and deadline from the authorized insurer or broker without paying twice.",
+      "timing": "Now December 8; two calendar days after earliest unresolved condition",
+      "send": "Finance, reconcile the operative IPFS notices and existing payment application now, and obtain written current coverage, applicable cure amount and deadline from the authorized insurer or broker without paying twice.",
       "est_value": "UNVERIFIED",
       "value": "Operational continuity"
     },
     {
-      "title": "Heritage: verify today's promised shipment",
-      "why": "Joseph is waiting on the shipment Aidan promised for Monday December 7 after acknowledging payment. Due today, not yet overdue this morning; released counts, packout and carrier acceptance remain unverified, and residual tallow is disputed.",
-      "owner": "Aidan → warehouse/QA and human Sam; stock/title reconciliation → authorized Finance/legal owner",
-      "timing": "Today December 7, before carrier cutoff; obtain the actual cutoff rather than assuming one",
-      "send": "Warehouse and QA, verify Heritage's released quantity, packed count and carrier plan for today's promised shipment, and bring Sam the evidence and any blocker before cutoff while reconciling the disputed remaining stock separately.",
+      "title": "SOCRI: resolve the payment trace and firm shipping date",
+      "why": "Barbara's December 7 original reports funds still uncredited and bank investigation; Aidan's existing Sent requested a firm ship date by EOD December 7, one day ago. A supplier-accepted date and actual movement remain unverified; this is not proof the transfer failed or no reply exists elsewhere.",
+      "owner": "Aidan → human Finance/Purchasing and human Sam for sold-job risk",
+      "timing": "Today December 8; requested answer date passed one day ago",
+      "send": "Finance and Purchasing, reconcile SOCRI's existing transfer and proforma 281 with Barbara's latest report, check for the shipping answer I requested yesterday, and bring Sam the verified blocker and origin-specific dispatch plan today without another payment or duplicate chase.",
       "est_value": "UNVERIFIED",
       "value": "Operational continuity"
     }
@@ -90,41 +90,41 @@
   "topTasks": [
     {
       "rank": 1,
-      "title": "Silk: establish authorized lot disposition",
-      "why": "QA and fulfillment still need controlled microbial results, reconciled batch records and shipment trace. The November 13 discrepancy is 24 days old, not a contractual-overdue calculation; signatures and CRM stages do not establish release.",
+      "title": "Silk: obtain authorized lot-specific disposition",
+      "why": "QA and fulfillment still need controlled microbial results, reconciled batch records and shipment trace for lots 1110128 and 1111128. The November 13 discrepancy is 25 days old, not a contractual-overdue measure; signatures and CRM stages do not establish release.",
       "owner": "Aidan → Aaron/Evelyn and human Sam",
-      "due": "Today December 7, before further fulfillment",
+      "due": "Today December 8, before further fulfillment",
       "priority": "high",
       "revenue": "Operational continuity"
     },
     {
       "rank": 2,
-      "title": "IPFS: establish current coverage after yesterday's condition",
-      "why": "Finance's written disposition is missing. The earliest unresolved condition passed yesterday December 6 at 5 PM Central / 6 PM Eastern; that is not proof of cancellation, unpaid balance or an extension to December 7/13.",
+      "title": "IPFS: establish written current coverage",
+      "why": "Human Finance's verified disposition is missing. The earliest unresolved condition passed December 6 at 5 PM Central / 6 PM Eastern, two calendar days ago; cancellation, settlement and any extension remain unverified. The new COI request does not establish coverage.",
       "owner": "Aidan → human Finance; unresolved operational exposure → human Sam",
-      "due": "Now December 7; one calendar day after the earliest unresolved condition",
+      "due": "Now December 8; two calendar days after earliest unresolved condition",
       "priority": "high",
       "revenue": "Operational continuity"
     },
     {
       "rank": 3,
-      "title": "Heritage: verify today's promised shipment",
-      "why": "Joseph is waiting on the shipment Aidan promised for Monday December 7 after acknowledging payment. Due today, not yet overdue this morning; released counts, packout and carrier acceptance remain unverified, and residual tallow is disputed.",
-      "owner": "Aidan → warehouse/QA and human Sam; stock/title reconciliation → authorized Finance/legal owner",
-      "due": "Today December 7, before carrier cutoff; obtain the actual cutoff rather than assuming one",
+      "title": "SOCRI: resolve the payment trace and firm shipping date",
+      "why": "Barbara's December 7 original reports funds still uncredited and bank investigation; Aidan's existing Sent requested a firm ship date by EOD December 7, one day ago. A supplier-accepted date and actual movement remain unverified; this is not proof the transfer failed or no reply exists elsewhere.",
+      "owner": "Aidan → human Finance/Purchasing and human Sam for sold-job risk",
+      "due": "Today December 8; requested answer date passed one day ago",
       "priority": "high",
       "revenue": "Operational continuity"
     }
   ],
   "pipelineStat": {
-    "note": "5 tentative calendar entries within 96 hours; nearest TODAY December 7 at 9:30 AM Eastern. CRM: 20 active tasks, 15 overdue, 1 due today, 2 later and 2 undated. Calendar status is not acceptance.",
+    "note": "3 tentative calendar entries within 96 hours; nearest TODAY December 8 at 10:30 AM Eastern. One dated CRM task due December 9; calendar entries are not accepted plans.",
     "open_purchase_orders": null,
     "open_purchase_orders_value": "UNVERIFIED",
     "long_lead_items": [],
     "unverified_raw_material_prices": [],
     "overdue_purchasing_tasks": [],
     "suppliers_awaiting_response": "UNVERIFIED",
-    "last_verified": "2026-12-07T12:10:11.164Z"
+    "last_verified": "2026-12-08T12:09:17.325Z"
   },
   "purchasingIntelligence": null
 }
