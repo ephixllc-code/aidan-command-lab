@@ -1,87 +1,87 @@
 {
-  "date": "2026-12-10",
-  "ts": "2026-12-10T12:14:38.065Z",
+  "date": "2026-12-11",
+  "ts": "2026-12-11T12:13:24.808Z",
   "brief": [
     {
-      "t": "START HERE: Call Aaron and Evelyn with human Sam and put the Silk two-lot release packet in front of them before further fulfillment.",
+      "t": "START HERE: Bring Aaron, Evelyn and human Sam to the Silk stock with the controlled two-lot release packet before further fulfillment.",
       "hot": true
     },
     {
-      "t": "ACT NOW 1: Silk: verify lot-specific QA disposition. QA and fulfillment are waiting on controlled results, batch records and shipment trace for lots 1110128/1111128. CRM makes output available without a QC hold; availability is not release. The November 13 discrepancy is 27 days old, not a contractual overdue claim. Owner: Aidan → Aaron/Evelyn with human Sam. Due: Today December 10, before further fulfillment. Suggested internal message (not sent): Aaron and Evelyn, bring the controlled Silk two-lot results, batch records and shipment trace to Sam now, confirm containment and document the authorized lot-specific disposition before further fulfillment.",
+      "t": "ACT NOW 1: Silk: obtain lot-specific QA disposition. QA and fulfillment still need controlled results, batch records and order-to-lot trace for 1110128/1111128. Fresh CRM still posts finished goods as available without a QC hold; availability is not release. November 13 discrepancies are 28 days old, not a contractual overdue claim. Owner: Aidan → Aaron/Evelyn with human Sam. Due: Today December 11, before further fulfillment. Suggested internal message (not sent by this review): Aaron and Evelyn, bring the controlled Silk two-lot results, batch records and shipment trace to Sam at the physical stock now and document the authorized lot-specific disposition before further fulfillment.",
       "hot": true
     },
     {
-      "t": "ACT NOW 2: SOCRI: secure a verified SILGREEN recovery. Luke requests shipment today to protect next week’s production and wholesale deadline. This order’s material is in Italy, subject to credited payment; dispatch, firm ETA and customs responsibility remain unverified. Today’s request is not overdue; the December 7 status demand is three days old. A separate escalation draft remains unsent pending approval. Owner: Aidan → human Sam/Finance, then Purchasing/logistics. Due: Today December 10; supplier-confirmed recovery needed now. Suggested internal message (not sent): Sam and Finance, reconcile the existing SOCRI payment today, then confirm supplier release, carrier-supported dispatch and arrival, and customs responsibility against Luke’s production need without paying or chasing twice.",
+      "t": "ACT NOW 2: SOCRI: verify today's collection and protect the production date. Supplier reports Priority tracking 860186777120 and estimated December 16 delivery; today's planned collection is not carrier-confirmed. Delivery note says DAP/Farmington Hills, but invoice retains Wixom. Payment reconciliation, actual label/customs and next-week production impact remain open. Luke's December 10 dispatch request is one day past, not proven missed. Existing Sam escalation is verified Sent. Owner: Aidan → human Sam/Finance with Purchasing, logistics and production. Due: Today December 11, before relying on next week's production. Suggested internal message (not sent by this review): Sam and Finance, use the existing SOCRI escalation to reconcile credited funds, today's carrier acceptance under 860186777120, the actual Farmington Hills label, DAP/customs and the December 16 estimate against production need without duplicate payment or outreach.",
       "hot": true
     },
     {
-      "t": "ACT NOW 3: IPFS: obtain written current coverage. Finance's disposition remains unverified four calendar dates after the earliest unresolved December 6, 6 PM Eastern condition. No verified extension, settlement, cancellation or current coverage; later notices and a separate COI request do not resolve it. Owner: Aidan → human Finance; unresolved exposure → human Sam. Due: Now December 10; four calendar dates after earliest condition. Suggested internal message (not sent): Finance, reconcile the operative IPFS notices and existing payment application now and obtain written current coverage, applicable cure amount and deadline from the authorized insurer or broker without paying twice.",
+      "t": "ACT NOW 3: IPFS: obtain written current coverage. Finance's current disposition is still unverified five calendar dates after the earliest unresolved December 6, 6 PM Eastern condition. No verified extension, settlement, cancellation or current coverage; later notices and COI requests do not resolve it. Owner: Aidan → human Finance; unresolved exposure → human Sam. Due: Now December 11; five calendar dates after earliest condition. Suggested internal message (not sent by this review): Finance, reconcile the operative IPFS notices and existing payment application now and obtain written current coverage, applicable cure amount and deadline from the authorized insurer or broker without paying twice.",
       "hot": true
     }
   ],
   "next": [
-    "Recommendation: Confirm Silk containment first, resolve SOCRI's existing-payment and dispatch gates today, and get Finance's written IPFS coverage status.",
-    "Scheduled: 2 tentative calendar entries; nearest today, December 10 at 10 AM Eastern, overlapping. Confirm attendance before 10 AM.",
-    "Noise: 54 other fresh Inbox messages do not displace these priorities; lower-ranked unresolved work is not cleared.",
-    "SOCRI's fresh wholesale-risk escalation displaces Talova. Aidan now reports Talova shipped Monday; exact 700-unit order/lot/carrier linkage remains unverified. Displacement is not closure.",
-    "Coverage: Dec 9 7 AM–Dec 10 7 AM Eastern: 61 Inbox + 11 Sent unique fresh non-drafts; Email retrieved all 72 full bodies. 57 current draft bodies compared: 54 unchanged, 1 exact-HTML change, 2 new; 1 prior ID absent, disposition unknown. Older unread buckets capped at 50; older awaiting-reply coverage targeted, not exhaustive. CRM/calendar reviewed; one task timer/date display remains ambiguous. Purchasing relied on owner evidence after one repair. WhatsApp signed out: relink with Aidan’s phone; unread unavailable. No operational actions; suggested messages not sent, proposed ownership not accepted."
+    "Recommendation: Resolve Silk's controlled lot disposition first, verify SOCRI's actual handoff and production impact today, and obtain written IPFS coverage status.",
+    "Scheduled: 3 tentative calendar entries in the reviewed four-day window; nearest Monday December 14 at 9:30 AM Eastern. Attendance unconfirmed.",
+    "Noise: 18 lower-ranked subjects in the selected fresh email evidence; unresolved work is not cleared. This is not a complete backlog count.",
+    "Silk → SOCRI → IPFS retained; no displacement. Lower-ranked unresolved work remains tracked.",
+    "Outlook Dec10 7AM–Dec11 7AM Eastern: 67 Inbox +11 Sent =78 unique fresh non-drafts, full bodies retrieved; 444 full bodies overall. Four broader unread buckets capped at50; older quiet/awaiting-reply review targeted, not exhaustive. 56 saved drafts fully read; 53 unchanged,2 HTML-only changes with identical plain text,1 new,2 absent/404. Zero initial retrieval errors;2 supplemental absent-ID404s. CRM read-only; task timer prevents a blanket48h completeness claim. WhatsApp QR-signed-out: unread unavailable, relink needed; existing text pause preserved. Both lanes returned substantive reports before original deadlines; Purchasing relied on one safe owner repair after local isolation, not a global outage. No operational messages or record changes."
   ],
   "kb": [],
-  "signal": "Protect controlled lot release, recover SILGREEN supply and establish current insurance coverage.",
+  "signal": "Protect controlled lot release, verify SILGREEN handoff and establish current insurance coverage.",
   "redflags": [
-    "QA and fulfillment are waiting on controlled results, batch records and shipment trace for lots 1110128/1111128. CRM makes output available without a QC hold; availability is not release. The November 13 discrepancy is 27 days old, not a contractual overdue claim.",
-    "Luke requests shipment today to protect next week’s production and wholesale deadline. This order’s material is in Italy, subject to credited payment; dispatch, firm ETA and customs responsibility remain unverified. Today’s request is not overdue; the December 7 status demand is three days old. A separate escalation draft remains unsent pending approval.",
-    "Finance's disposition remains unverified four calendar dates after the earliest unresolved December 6, 6 PM Eastern condition. No verified extension, settlement, cancellation or current coverage; later notices and a separate COI request do not resolve it."
+    "QA and fulfillment still need controlled results, batch records and order-to-lot trace for 1110128/1111128. Fresh CRM still posts finished goods as available without a QC hold; availability is not release. November 13 discrepancies are 28 days old, not a contractual overdue claim.",
+    "Supplier reports Priority tracking 860186777120 and estimated December 16 delivery; today's planned collection is not carrier-confirmed. Delivery note says DAP/Farmington Hills, but invoice retains Wixom. Payment reconciliation, actual label/customs and next-week production impact remain open. Luke's December 10 dispatch request is one day past, not proven missed. Existing Sam escalation is verified Sent.",
+    "Finance's current disposition is still unverified five calendar dates after the earliest unresolved December 6, 6 PM Eastern condition. No verified extension, settlement, cancellation or current coverage; later notices and COI requests do not resolve it."
   ],
   "team": [
     {
       "name": "Purchasing",
-      "status": "Full revised report received 12:10:26Z before original deadline; sole repair consumed; independent local service access isolated, owner source packet attributed."
+      "status": "Full revised report received within original deadline after sole same-ID source repair; owner-attributed fresh evidence, independent access locally unavailable. Collection closed."
     },
     {
       "name": "Email",
-      "status": "Full report and actual safe source/draft artifacts received before original deadline. 72 fresh non-draft full bodies, 57 draft full bodies; four unread buckets capped50; no operational actions."
+      "status": "Full report,95 safe source bodies/headers,56-draft inventory,query ledger and changed-document findings received; independent Outlook access. Collection closed."
     }
   ],
   "pipeline": null,
   "pipelineDeals": [],
-  "noise": "54 other fresh Inbox messages do not displace these priorities; lower-ranked unresolved work is not cleared.",
+  "noise": "18 lower-ranked subjects in the selected fresh email evidence; unresolved work is not cleared. This is not a complete backlog count.",
   "teamMembers": {
     "aidan": {
       "display_name": "Aidan",
-      "top_task": "Silk: verify lot-specific QA disposition",
+      "top_task": "Silk: obtain lot-specific QA disposition",
       "tasks": [
-        "Silk: verify lot-specific QA disposition",
-        "SOCRI: secure a verified SILGREEN recovery",
+        "Silk: obtain lot-specific QA disposition",
+        "SOCRI: verify today's collection and protect the production date",
         "IPFS: obtain written current coverage"
       ],
-      "notes": "Supplier costs only. No commercial commitments or customer/deal/quote edits."
+      "notes": "No commercial commitments or customer/deal/quote edits."
     }
   },
   "revenueActions": [
     {
-      "title": "Silk: verify lot-specific QA disposition",
-      "why": "QA and fulfillment are waiting on controlled results, batch records and shipment trace for lots 1110128/1111128. CRM makes output available without a QC hold; availability is not release. The November 13 discrepancy is 27 days old, not a contractual overdue claim.",
+      "title": "Silk: obtain lot-specific QA disposition",
+      "why": "QA and fulfillment still need controlled results, batch records and order-to-lot trace for 1110128/1111128. Fresh CRM still posts finished goods as available without a QC hold; availability is not release. November 13 discrepancies are 28 days old, not a contractual overdue claim.",
       "owner": "Aidan → Aaron/Evelyn with human Sam",
-      "timing": "Today December 10, before further fulfillment",
-      "send": "Aaron and Evelyn, bring the controlled Silk two-lot results, batch records and shipment trace to Sam now, confirm containment and document the authorized lot-specific disposition before further fulfillment.",
+      "timing": "Today December 11, before further fulfillment",
+      "send": "Aaron and Evelyn, bring the controlled Silk two-lot results, batch records and shipment trace to Sam at the physical stock now and document the authorized lot-specific disposition before further fulfillment.",
       "est_value": "UNVERIFIED",
       "value": "Operational continuity"
     },
     {
-      "title": "SOCRI: secure a verified SILGREEN recovery",
-      "why": "Luke requests shipment today to protect next week’s production and wholesale deadline. This order’s material is in Italy, subject to credited payment; dispatch, firm ETA and customs responsibility remain unverified. Today’s request is not overdue; the December 7 status demand is three days old. A separate escalation draft remains unsent pending approval.",
-      "owner": "Aidan → human Sam/Finance, then Purchasing/logistics",
-      "timing": "Today December 10; supplier-confirmed recovery needed now",
-      "send": "Sam and Finance, reconcile the existing SOCRI payment today, then confirm supplier release, carrier-supported dispatch and arrival, and customs responsibility against Luke’s production need without paying or chasing twice.",
+      "title": "SOCRI: verify today's collection and protect the production date",
+      "why": "Supplier reports Priority tracking 860186777120 and estimated December 16 delivery; today's planned collection is not carrier-confirmed. Delivery note says DAP/Farmington Hills, but invoice retains Wixom. Payment reconciliation, actual label/customs and next-week production impact remain open. Luke's December 10 dispatch request is one day past, not proven missed. Existing Sam escalation is verified Sent.",
+      "owner": "Aidan → human Sam/Finance with Purchasing, logistics and production",
+      "timing": "Today December 11, before relying on next week's production",
+      "send": "Sam and Finance, use the existing SOCRI escalation to reconcile credited funds, today's carrier acceptance under 860186777120, the actual Farmington Hills label, DAP/customs and the December 16 estimate against production need without duplicate payment or outreach.",
       "est_value": "UNVERIFIED",
       "value": "Operational continuity"
     },
     {
       "title": "IPFS: obtain written current coverage",
-      "why": "Finance's disposition remains unverified four calendar dates after the earliest unresolved December 6, 6 PM Eastern condition. No verified extension, settlement, cancellation or current coverage; later notices and a separate COI request do not resolve it.",
+      "why": "Finance's current disposition is still unverified five calendar dates after the earliest unresolved December 6, 6 PM Eastern condition. No verified extension, settlement, cancellation or current coverage; later notices and COI requests do not resolve it.",
       "owner": "Aidan → human Finance; unresolved exposure → human Sam",
-      "timing": "Now December 10; four calendar dates after earliest condition",
+      "timing": "Now December 11; five calendar dates after earliest condition",
       "send": "Finance, reconcile the operative IPFS notices and existing payment application now and obtain written current coverage, applicable cure amount and deadline from the authorized insurer or broker without paying twice.",
       "est_value": "UNVERIFIED",
       "value": "Operational continuity"
@@ -90,41 +90,41 @@
   "topTasks": [
     {
       "rank": 1,
-      "title": "Silk: verify lot-specific QA disposition",
-      "why": "QA and fulfillment are waiting on controlled results, batch records and shipment trace for lots 1110128/1111128. CRM makes output available without a QC hold; availability is not release. The November 13 discrepancy is 27 days old, not a contractual overdue claim.",
+      "title": "Silk: obtain lot-specific QA disposition",
+      "why": "QA and fulfillment still need controlled results, batch records and order-to-lot trace for 1110128/1111128. Fresh CRM still posts finished goods as available without a QC hold; availability is not release. November 13 discrepancies are 28 days old, not a contractual overdue claim.",
       "owner": "Aidan → Aaron/Evelyn with human Sam",
-      "due": "Today December 10, before further fulfillment",
+      "due": "Today December 11, before further fulfillment",
       "priority": "high",
       "revenue": "Operational continuity"
     },
     {
       "rank": 2,
-      "title": "SOCRI: secure a verified SILGREEN recovery",
-      "why": "Luke requests shipment today to protect next week’s production and wholesale deadline. This order’s material is in Italy, subject to credited payment; dispatch, firm ETA and customs responsibility remain unverified. Today’s request is not overdue; the December 7 status demand is three days old. A separate escalation draft remains unsent pending approval.",
-      "owner": "Aidan → human Sam/Finance, then Purchasing/logistics",
-      "due": "Today December 10; supplier-confirmed recovery needed now",
+      "title": "SOCRI: verify today's collection and protect the production date",
+      "why": "Supplier reports Priority tracking 860186777120 and estimated December 16 delivery; today's planned collection is not carrier-confirmed. Delivery note says DAP/Farmington Hills, but invoice retains Wixom. Payment reconciliation, actual label/customs and next-week production impact remain open. Luke's December 10 dispatch request is one day past, not proven missed. Existing Sam escalation is verified Sent.",
+      "owner": "Aidan → human Sam/Finance with Purchasing, logistics and production",
+      "due": "Today December 11, before relying on next week's production",
       "priority": "high",
       "revenue": "Operational continuity"
     },
     {
       "rank": 3,
       "title": "IPFS: obtain written current coverage",
-      "why": "Finance's disposition remains unverified four calendar dates after the earliest unresolved December 6, 6 PM Eastern condition. No verified extension, settlement, cancellation or current coverage; later notices and a separate COI request do not resolve it.",
+      "why": "Finance's current disposition is still unverified five calendar dates after the earliest unresolved December 6, 6 PM Eastern condition. No verified extension, settlement, cancellation or current coverage; later notices and COI requests do not resolve it.",
       "owner": "Aidan → human Finance; unresolved exposure → human Sam",
-      "due": "Now December 10; four calendar dates after earliest condition",
+      "due": "Now December 11; five calendar dates after earliest condition",
       "priority": "high",
       "revenue": "Operational continuity"
     }
   ],
   "pipelineStat": {
-    "note": "2 tentative calendar entries; nearest today, December 10 at 10 AM Eastern, overlapping. Confirm attendance before 10 AM.",
+    "note": "3 tentative calendar entries in the reviewed four-day window; nearest Monday December 14 at 9:30 AM Eastern. Attendance unconfirmed.",
     "open_purchase_orders": null,
     "open_purchase_orders_value": "UNVERIFIED",
     "long_lead_items": [],
     "unverified_raw_material_prices": [],
     "overdue_purchasing_tasks": [],
     "suppliers_awaiting_response": "UNVERIFIED",
-    "last_verified": "2026-12-10T12:14:38.065Z"
+    "last_verified": "2026-12-11T12:13:24.808Z"
   },
   "purchasingIntelligence": null
 }
