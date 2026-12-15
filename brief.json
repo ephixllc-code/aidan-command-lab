@@ -1,88 +1,79 @@
 {
-  "date": "2026-12-14",
-  "ts": "2026-12-14T12:11:20.477Z",
+  "date": "2026-12-15",
+  "ts": "2026-12-15T12:12:52.088Z",
   "brief": [
     {
-      "t": "START HERE: Bring Aaron, Evelyn and human Sam to the physical Silk stock with the controlled two-lot release packet before further fulfillment reliance.",
+      "t": "START HERE: Bring Aaron, Evelyn and human Sam to the physical Silk stock with both lots’ controlled release records.",
       "hot": true
     },
     {
-      "t": "ACT NOW 1: Silk: obtain lot-specific QA disposition. QA and fulfillment still need accepted tests, reconciled batch records and shipment trace for lots 1110128/1111128. Fresh CRM output is available automatically without a QC hold; that is not human release. November 13 discrepancies are 31 calendar days old, not a contractual overdue claim. Owner: Aidan → Aaron/Evelyn with human Sam. Due: Today December 14, before further fulfillment reliance; proposed action gate. Suggested internal message (not sent by this review): Aaron and Evelyn, bring both Silk lots and their controlled tests, batch records and shipment trace to Sam at the physical stock now and document the authorized lot-specific disposition.",
+      "t": "ACT NOW 1: Silk — obtain lot-specific QA disposition. QA and fulfillment still need reconciled tests, batch records and shipment trace for both lots. The November 13 discrepancies are 32 calendar days old; CRM availability is not release. Owner: Aidan with Aaron, Evelyn, human Sam and warehouse (proposed). Due: Today, before use or fulfillment reliance; meeting time unconfirmed. Suggested internal message (not sent by this review): Aaron and Evelyn, meet Sam at the Silk stock with both lots’ controlled records today and document the authorized disposition before further fulfillment.",
       "hot": true
     },
     {
-      "t": "ACT NOW 2: Critical materials: verify today's SOCRI pickup and both destinations. SOCRI now explicitly reports Friday December 11 collection failed after a van breakdown, three calendar days ago. Today's pickup is only planned; the prior December 16 ETA is unconfirmed. Production needs carrier acceptance and corrected destination evidence. Estogel's prior label points to old Wixom with a December 15 estimate; contents, pickup and remaining 2 kg dispatch are unverified. Owner: Aidan → authorized logistics/Purchasing, receiving/QA and production; existing human Sam/Finance escalation retained. Due: Today December 14, before relying on inbound dates; proposed action gate. Suggested internal message (not sent by this review): Logistics and Purchasing, verify actual SOCRI collection today, obtain a revised ETA, and reconcile each consignment's destination, material, lot and quantity against production need through the existing case without duplicate orders, payments or chases.",
+      "t": "ACT NOW 2: SOCRI + Estogel — verify custody and destination. Production still lacks usable inbound dates. SOCRI now reports warehouse departure, not independent carrier acceptance; Estogel’s prior estimate is today and its invoice still names Wixom. SOCRI’s requested balance also differs from the inspected invoice arithmetic. Owner: Aidan with authorized logistics, receiving, QA and human Finance (proposed). Due: Today, four days after failed Friday SOCRI pickup; before inbound reliance or another payment. Suggested internal message (not sent by this review): Logistics, verify carrier custody, current ETA and actual destination separately for SOCRI and Estogel today; Finance, reconcile SOCRI’s invoice and existing credit before any retry.",
       "hot": true
     },
     {
-      "t": "ACT NOW 3: IPFS: obtain written current coverage status. Finance and operations still lack authoritative current coverage and payment application eight calendar days after the earliest unresolved December 6 condition. Passed dates and later notices do not prove lapse, reinstatement or payment. Owner: Aidan → human Finance/insurance; demonstrated operational exposure → human Sam. Due: Now December 14, before coverage reliance or payment retry; proposed action gate. Suggested internal message (not sent by this review): Finance, reconcile the operative IPFS notices and existing payment attempts now and obtain written current coverage, applicable cure amount and deadline from the authorized insurer or broker without paying twice.",
+      "t": "ACT NOW 3: Consumers Energy — verify the shutoff notice is cleared. Facilities and production need authoritative clearance of a notice dated December 8 for shutoff on or after December 21, six calendar days away. Your December 14 payment/transfer reply is not utility confirmation that the notice is rescinded. Owner: Aidan with facilities, authorized Finance and utility representative (proposed). Due: Verify today, before the December 21 shutoff threshold; no overdue claim. Suggested internal message (not sent by this review): Facilities and Finance, obtain Consumers Energy confirmation today that service remains active, the December 21 shutoff notice is cleared and the account transfer is completed or safely arranged; reconcile existing payment before any retry.",
       "hot": true
     }
   ],
   "next": [
-    "Recommendation: Close Silk's controlled lot disposition first; establish today's critical-material custody and destinations, then secure written insurance status.",
-    "Scheduled: 7 calendar entries in the next 96 hours (6 tentative, 1 busy); nearest today December 14, 9:30 AM Eastern. CRM: 1 dated task today, 1 tomorrow, 3 December 18; 13 date-past and 2 undated. Attendance/outcomes unconfirmed; customer-commercial decisions remain human Sam's.",
-    "Noise: 44 other lower-ranked anchored conversations in the selected review; tracked, not cleared. This bounded conversation count is not 44 urgent risks or a mailbox-wide backlog census.",
-    "Silk → critical material logistics → IPFS retained. Fresh lower-ranked requests do not displace these gates. No fourth Act Now.",
-    "Email and revised Purchasing substantive returns arrived before original deadlines; sole Purchasing repair consumed, collection closed. Outlook Dec13 12Z–Dec14 12Z:15Inbox/0Sent;900 unique full bodies including history/drafts,53queries,0errors.57 draft full bodies:56unchanged,1new independent SOCRI material-update draft,0changedexisting/absent. Original Dec10 escalation is Sent; new update remains unsent, specific approval pending as last reported and not rechecked here. Older unread/awaiting-reply coverage bounded, not exhaustive; no native continuation/offset. No changed material attachment required re-audit. Fresh named-Aidan CRM20active/1125total; Silk trace loads, not QA clearance. WhatsApp QR-signed-out, unread unavailable; known relink/text pause preserved. No operational actions by this review; proposed owners are not accepted assignments."
+    "Recommendation: Close Silk’s controlled disposition first.",
+    "Scheduled: 5 calendar entries over the next 96 hours; nearest today 10:00 AM Eastern, busy. CRM: 0 dated tasks today/tomorrow, 1 December 17 and 4 December 18. Invitations are not attendance.",
+    "Noise: 43 lower-ranked anchored conversations reviewed; not cleared and not a complete backlog census.",
+    "Consumers Energy displaces IPFS because of its specific facility-wide shutoff threshold. IPFS remains unresolved; no lapse or successful payment inferred. Proposed owners have not accepted assignments; suggested messages are not sent.",
+    "Sources: Aidan’s Outlook, named-Aidan CRM, calendar and attributed Purchasing assessment. Email: 58 fresh Inbox + 3 Sent; 786 unique full bodies including drafts/history, 42 queries, no retrieval errors; 59 draft full bodies (56 unchanged, 1 changed independent SOCRI draft, 2 new signature-only shells, 0 absent), all unsent. Older unread/awaiting-reply coverage is bounded, not exhaustive. New utility notice and printer quote inspected; unchanged attachments not re-audited. WhatsApp remains signed out; unread unavailable. No operational actions by this review."
   ],
   "kb": [],
-  "signal": "Close Silk's controlled lot disposition first; establish today's critical-material custody and destinations, then secure written insurance status.",
+  "signal": "Close Silk’s controlled disposition first.",
   "redflags": [
-    "QA and fulfillment still need accepted tests, reconciled batch records and shipment trace for lots 1110128/1111128. Fresh CRM output is available automatically without a QC hold; that is not human release. November 13 discrepancies are 31 calendar days old, not a contractual overdue claim.",
-    "SOCRI now explicitly reports Friday December 11 collection failed after a van breakdown, three calendar days ago. Today's pickup is only planned; the prior December 16 ETA is unconfirmed. Production needs carrier acceptance and corrected destination evidence. Estogel's prior label points to old Wixom with a December 15 estimate; contents, pickup and remaining 2 kg dispatch are unverified.",
-    "Finance and operations still lack authoritative current coverage and payment application eight calendar days after the earliest unresolved December 6 condition. Passed dates and later notices do not prove lapse, reinstatement or payment."
+    "QA and fulfillment still need reconciled tests, batch records and shipment trace for both lots. The November 13 discrepancies are 32 calendar days old; CRM availability is not release.",
+    "Production still lacks usable inbound dates. SOCRI now reports warehouse departure, not independent carrier acceptance; Estogel’s prior estimate is today and its invoice still names Wixom. SOCRI’s requested balance also differs from the inspected invoice arithmetic.",
+    "Facilities and production need authoritative clearance of a notice dated December 8 for shutoff on or after December 21, six calendar days away. Your December 14 payment/transfer reply is not utility confirmation that the notice is rescinded."
   ],
-  "team": [
-    {
-      "name": "Purchasing",
-      "status": "Revised substantive report delivered before original12:13:11.795Z deadline after sole source repair. Email and owner findings explicitly attributed, not independent Purchasing source audit; collection closed."
-    },
-    {
-      "name": "Email",
-      "status": "Substantive report, safe originals,53-query ledger,57 exact-ID draft inventory/comparison and44 bounded conversation inventory delivered before original12:13:11.825Z deadline. No operational actions; collection closed."
-    }
-  ],
+  "team": [],
   "pipeline": null,
   "pipelineDeals": [],
-  "noise": "44 other lower-ranked anchored conversations in the selected review; tracked, not cleared. This bounded conversation count is not 44 urgent risks or a mailbox-wide backlog census.",
+  "noise": "43 lower-ranked anchored conversations reviewed; not cleared and not a complete backlog census.",
   "teamMembers": {
     "aidan": {
       "display_name": "Aidan",
-      "top_task": "Silk: obtain lot-specific QA disposition",
+      "top_task": "Silk — obtain lot-specific QA disposition",
       "tasks": [
-        "Silk: obtain lot-specific QA disposition",
-        "Critical materials: verify today's SOCRI pickup and both destinations",
-        "IPFS: obtain written current coverage status"
+        "Silk — obtain lot-specific QA disposition",
+        "SOCRI + Estogel — verify custody and destination",
+        "Consumers Energy — verify the shutoff notice is cleared"
       ],
       "notes": "Read-only review; no commercial commitments or operational changes."
     }
   },
   "revenueActions": [
     {
-      "title": "Silk: obtain lot-specific QA disposition",
-      "why": "QA and fulfillment still need accepted tests, reconciled batch records and shipment trace for lots 1110128/1111128. Fresh CRM output is available automatically without a QC hold; that is not human release. November 13 discrepancies are 31 calendar days old, not a contractual overdue claim.",
-      "owner": "Aidan → Aaron/Evelyn with human Sam",
-      "timing": "Today December 14, before further fulfillment reliance; proposed action gate",
-      "send": "Aaron and Evelyn, bring both Silk lots and their controlled tests, batch records and shipment trace to Sam at the physical stock now and document the authorized lot-specific disposition.",
+      "title": "Silk — obtain lot-specific QA disposition",
+      "why": "QA and fulfillment still need reconciled tests, batch records and shipment trace for both lots. The November 13 discrepancies are 32 calendar days old; CRM availability is not release.",
+      "owner": "Aidan with Aaron, Evelyn, human Sam and warehouse (proposed)",
+      "timing": "Today, before use or fulfillment reliance; meeting time unconfirmed",
+      "send": "Aaron and Evelyn, meet Sam at the Silk stock with both lots’ controlled records today and document the authorized disposition before further fulfillment.",
       "est_value": "UNVERIFIED",
       "value": "Operational continuity"
     },
     {
-      "title": "Critical materials: verify today's SOCRI pickup and both destinations",
-      "why": "SOCRI now explicitly reports Friday December 11 collection failed after a van breakdown, three calendar days ago. Today's pickup is only planned; the prior December 16 ETA is unconfirmed. Production needs carrier acceptance and corrected destination evidence. Estogel's prior label points to old Wixom with a December 15 estimate; contents, pickup and remaining 2 kg dispatch are unverified.",
-      "owner": "Aidan → authorized logistics/Purchasing, receiving/QA and production; existing human Sam/Finance escalation retained",
-      "timing": "Today December 14, before relying on inbound dates; proposed action gate",
-      "send": "Logistics and Purchasing, verify actual SOCRI collection today, obtain a revised ETA, and reconcile each consignment's destination, material, lot and quantity against production need through the existing case without duplicate orders, payments or chases.",
+      "title": "SOCRI + Estogel — verify custody and destination",
+      "why": "Production still lacks usable inbound dates. SOCRI now reports warehouse departure, not independent carrier acceptance; Estogel’s prior estimate is today and its invoice still names Wixom. SOCRI’s requested balance also differs from the inspected invoice arithmetic.",
+      "owner": "Aidan with authorized logistics, receiving, QA and human Finance (proposed)",
+      "timing": "Today, four days after failed Friday SOCRI pickup; before inbound reliance or another payment",
+      "send": "Logistics, verify carrier custody, current ETA and actual destination separately for SOCRI and Estogel today; Finance, reconcile SOCRI’s invoice and existing credit before any retry.",
       "est_value": "UNVERIFIED",
       "value": "Operational continuity"
     },
     {
-      "title": "IPFS: obtain written current coverage status",
-      "why": "Finance and operations still lack authoritative current coverage and payment application eight calendar days after the earliest unresolved December 6 condition. Passed dates and later notices do not prove lapse, reinstatement or payment.",
-      "owner": "Aidan → human Finance/insurance; demonstrated operational exposure → human Sam",
-      "timing": "Now December 14, before coverage reliance or payment retry; proposed action gate",
-      "send": "Finance, reconcile the operative IPFS notices and existing payment attempts now and obtain written current coverage, applicable cure amount and deadline from the authorized insurer or broker without paying twice.",
+      "title": "Consumers Energy — verify the shutoff notice is cleared",
+      "why": "Facilities and production need authoritative clearance of a notice dated December 8 for shutoff on or after December 21, six calendar days away. Your December 14 payment/transfer reply is not utility confirmation that the notice is rescinded.",
+      "owner": "Aidan with facilities, authorized Finance and utility representative (proposed)",
+      "timing": "Verify today, before the December 21 shutoff threshold; no overdue claim",
+      "send": "Facilities and Finance, obtain Consumers Energy confirmation today that service remains active, the December 21 shutoff notice is cleared and the account transfer is completed or safely arranged; reconcile existing payment before any retry.",
       "est_value": "UNVERIFIED",
       "value": "Operational continuity"
     }
@@ -90,41 +81,41 @@
   "topTasks": [
     {
       "rank": 1,
-      "title": "Silk: obtain lot-specific QA disposition",
-      "why": "QA and fulfillment still need accepted tests, reconciled batch records and shipment trace for lots 1110128/1111128. Fresh CRM output is available automatically without a QC hold; that is not human release. November 13 discrepancies are 31 calendar days old, not a contractual overdue claim.",
-      "owner": "Aidan → Aaron/Evelyn with human Sam",
-      "due": "Today December 14, before further fulfillment reliance; proposed action gate",
+      "title": "Silk — obtain lot-specific QA disposition",
+      "why": "QA and fulfillment still need reconciled tests, batch records and shipment trace for both lots. The November 13 discrepancies are 32 calendar days old; CRM availability is not release.",
+      "owner": "Aidan with Aaron, Evelyn, human Sam and warehouse (proposed)",
+      "due": "Today, before use or fulfillment reliance; meeting time unconfirmed",
       "priority": "high",
       "revenue": "Operational continuity"
     },
     {
       "rank": 2,
-      "title": "Critical materials: verify today's SOCRI pickup and both destinations",
-      "why": "SOCRI now explicitly reports Friday December 11 collection failed after a van breakdown, three calendar days ago. Today's pickup is only planned; the prior December 16 ETA is unconfirmed. Production needs carrier acceptance and corrected destination evidence. Estogel's prior label points to old Wixom with a December 15 estimate; contents, pickup and remaining 2 kg dispatch are unverified.",
-      "owner": "Aidan → authorized logistics/Purchasing, receiving/QA and production; existing human Sam/Finance escalation retained",
-      "due": "Today December 14, before relying on inbound dates; proposed action gate",
+      "title": "SOCRI + Estogel — verify custody and destination",
+      "why": "Production still lacks usable inbound dates. SOCRI now reports warehouse departure, not independent carrier acceptance; Estogel’s prior estimate is today and its invoice still names Wixom. SOCRI’s requested balance also differs from the inspected invoice arithmetic.",
+      "owner": "Aidan with authorized logistics, receiving, QA and human Finance (proposed)",
+      "due": "Today, four days after failed Friday SOCRI pickup; before inbound reliance or another payment",
       "priority": "high",
       "revenue": "Operational continuity"
     },
     {
       "rank": 3,
-      "title": "IPFS: obtain written current coverage status",
-      "why": "Finance and operations still lack authoritative current coverage and payment application eight calendar days after the earliest unresolved December 6 condition. Passed dates and later notices do not prove lapse, reinstatement or payment.",
-      "owner": "Aidan → human Finance/insurance; demonstrated operational exposure → human Sam",
-      "due": "Now December 14, before coverage reliance or payment retry; proposed action gate",
+      "title": "Consumers Energy — verify the shutoff notice is cleared",
+      "why": "Facilities and production need authoritative clearance of a notice dated December 8 for shutoff on or after December 21, six calendar days away. Your December 14 payment/transfer reply is not utility confirmation that the notice is rescinded.",
+      "owner": "Aidan with facilities, authorized Finance and utility representative (proposed)",
+      "due": "Verify today, before the December 21 shutoff threshold; no overdue claim",
       "priority": "high",
       "revenue": "Operational continuity"
     }
   ],
   "pipelineStat": {
-    "note": "7 calendar entries in the next 96 hours (6 tentative, 1 busy); nearest today December 14, 9:30 AM Eastern. CRM: 1 dated task today, 1 tomorrow, 3 December 18; 13 date-past and 2 undated. Attendance/outcomes unconfirmed; customer-commercial decisions remain human Sam's.",
+    "note": "5 calendar entries over the next 96 hours; nearest today 10:00 AM Eastern, busy. CRM: 0 dated tasks today/tomorrow, 1 December 17 and 4 December 18. Invitations are not attendance.",
     "open_purchase_orders": null,
     "open_purchase_orders_value": "UNVERIFIED",
     "long_lead_items": [],
     "unverified_raw_material_prices": [],
     "overdue_purchasing_tasks": [],
     "suppliers_awaiting_response": "UNVERIFIED",
-    "last_verified": "2026-12-14T12:11:20.478Z"
+    "last_verified": "2026-12-15T12:12:52.089Z"
   },
   "purchasingIntelligence": null
 }
