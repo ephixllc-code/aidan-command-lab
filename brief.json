@@ -1,51 +1,51 @@
 {
-  "date": "2026-12-17",
-  "ts": "2026-12-17T12:12:02.397Z",
+  "date": "2026-12-18",
+  "ts": "2026-12-18T12:11:56.949Z",
   "brief": [
     {
       "t": "START HERE: Bring Aaron, Evelyn and Sam to the physical Silk stock with both lots’ controlled release records.",
       "hot": true
     },
     {
-      "t": "ACT NOW 1: Silk: obtain lot-specific QA disposition. QA and fulfillment still need reconciled tests, batch records and shipment trace for both lots. The November 13 discrepancies are 34 calendar days old; CRM availability is not human release. Owner: Proposed: Aidan with Aaron, Evelyn and human Sam. Due: Today, December 17, before further fulfillment reliance; 34 days since the recorded discrepancies. Suggested internal message (not sent by this review): Aaron and Evelyn, meet Sam at the Silk stock today and document the authorized disposition for both lots before further fulfillment.",
+      "t": "ACT NOW 1: Silk: obtain lot-specific QA disposition. QA and fulfillment still need reconciled tests, batch records and shipment trace for both lots. The November 13 discrepancies are 35 calendar days old; CRM availability is not human release. Owner: Proposed: Aidan with Aaron, Evelyn and human Sam. Due: Today, December 18, before further fulfillment reliance; 35 days since the recorded discrepancies. Suggested internal message (not sent by this review): Aaron and Evelyn, meet Sam at the Silk stock today and document the authorized disposition for both lots before further fulfillment.",
       "hot": true
     },
     {
-      "t": "ACT NOW 2: SOCRI + Estogel: verify shipment custody and destination. Production still lacks verified inbound dates and usable receipt. SOCRI now requests balance-payment proof, not another payment or a confirmed shipment hold. Estogel’s old-address exception remains unresolved; prior December 15/16 estimates are not accepted delivery commitments. Owner: Proposed: Aidan with logistics, receiving, QA and authorized Finance. Due: Today, December 17, before production reliance; original carrier commitment unverified, so days overdue unknown. Suggested internal message (not sent by this review): Logistics, verify custody, current ETA, destination and contents separately for both shipments today; Finance, match SOCRI’s proof request to existing payment and reconcile the balance before any retry.",
+      "t": "ACT NOW 2: SOCRI + Estogel: verify shipment custody and destination. Production still lacks verified custody, destination and usable receipt. Solabia says the remaining 2 kg Estogel can ship today from its warehouse—not that it has shipped. Keep that separate from the prior 4 kg partial’s old-address exception. SOCRI’s prior proof request and balance reconciliation remain open; overdue days cannot be verified from old estimates. Owner: Proposed: Aidan with logistics, receiving, QA and authorized Finance. Due: Today, December 18, before production reliance; carrier commitments unverified, so days overdue unknown. Suggested internal message (not sent by this review): Logistics, obtain actual dispatch and correct-destination evidence for Estogel’s remaining 2 kg today, and verify custody and destination separately for the prior 4 kg and SOCRI; Finance, reconcile existing SOCRI payment before any retry.",
       "hot": true
     },
     {
-      "t": "ACT NOW 3: Consumers Energy: obtain written shutoff prevention. Facilities and production need utility-issued continuity confirmation. The notice threatens shutoff on or after December 21, four days away; the payment/transfer claim does not establish posting, rescission or completed transfer. Owner: Proposed: Aidan with facilities and authorized Finance. Due: Today, December 17, ahead of the December 21 threshold in four calendar days; not yet past that threshold. Suggested internal message (not sent by this review): Facilities and Finance, obtain Consumers Energy confirmation today that service remains active, shutoff is prevented and the transfer is safely arranged; reconcile existing payment before any retry.",
+      "t": "ACT NOW 3: Consumers Energy: secure written shutoff prevention before the weekend. Facilities and production need utility-issued continuity confirmation. The notice threatens shutoff on or after Monday, December 21, three days away. Today is the last business day before that threshold; the payment/transfer claim is not clearance. Owner: Proposed: Aidan with facilities and authorized Finance. Due: Today, Friday December 18, before the weekend; December 21 threshold in three calendar days, not yet past. Suggested internal message (not sent by this review): Facilities and Finance, obtain Consumers Energy confirmation before the weekend that service remains active, shutoff is prevented and the transfer is safely arranged; reconcile existing payment before any retry.",
       "hot": true
     }
   ],
   "next": [
     "Recommendation: Close Silk’s controlled disposition first. Proposed owners are not confirmed assignments; suggested messages have not been sent.",
-    "Scheduled: 2 calendar entries over the next 96 hours, both today: nearest 10:00 AM Eastern; one tentative and one busy. CRM: 1 dated task today and 5 tomorrow. Calendar status is not attendance or commissioning.",
-    "Noise: 58 lower-ranked anchored conversations reviewed; not cleared and not a complete backlog census.",
+    "Scheduled: 2 tentative calendar entries over the next 96 hours; nearest Monday, December 21 at 9:30 AM Eastern. No calendar entries today. CRM: 5 dated tasks today and none tomorrow. Invitation status is not attendance.",
+    "Noise: 57 lower-ranked anchored conversations reviewed; not cleared and not a complete backlog census.",
     "Ranking unchanged: Silk → SOCRI + Estogel → Consumers Energy. IPFS remains displaced, not cleared.",
-    "Sources: Aidan’s Outlook, named-Aidan CRM, calendar and attributed Purchasing assessment. Email: 66 fresh Inbox + 8 Sent; 838 full bodies, 45 queries, 0 retrieval errors; no capped queries. All 59 draft bodies and compared fields unchanged; no new/absent; all unsent and holds preserved. Older unread/awaiting-reply coverage bounded, not exhaustive; afternoon/pre-November 30 gaps carried or targeted. Ten newly material attachment files inspected by Email with partial visual coverage disclosed; unchanged attachments not re-audited. WhatsApp QR-signed-out; unread unavailable. No operational actions by this review."
+    "Sources: Aidan’s Outlook, named-Aidan CRM, calendar and attributed Purchasing assessment. Email: 56 fresh Inbox + 4 Sent; 835 full bodies, 46 queries, 0 capped queries and 0 body-retrieval errors. One retrieval process timed out and resumed persisted results, not a global source outage. 60 draft full bodies: 59 existing bodies/compared fields unchanged, 1 new blank-subject signature-only unresolved-recipient shell, 0 absent; unsent holds preserved. Older unread/awaiting-reply coverage bounded, with older afternoon and pre-November 30 gaps; not exhaustive. Six changed attachments text/cell inspected, not visually validated; unchanged files not re-audited. WhatsApp QR-signed-out; unread unavailable. No operational actions by this review."
   ],
   "kb": [],
   "signal": "Close Silk’s controlled disposition first. Proposed owners are not confirmed assignments; suggested messages have not been sent.",
   "redflags": [
-    "QA and fulfillment still need reconciled tests, batch records and shipment trace for both lots. The November 13 discrepancies are 34 calendar days old; CRM availability is not human release.",
-    "Production still lacks verified inbound dates and usable receipt. SOCRI now requests balance-payment proof, not another payment or a confirmed shipment hold. Estogel’s old-address exception remains unresolved; prior December 15/16 estimates are not accepted delivery commitments.",
-    "Facilities and production need utility-issued continuity confirmation. The notice threatens shutoff on or after December 21, four days away; the payment/transfer claim does not establish posting, rescission or completed transfer."
+    "QA and fulfillment still need reconciled tests, batch records and shipment trace for both lots. The November 13 discrepancies are 35 calendar days old; CRM availability is not human release.",
+    "Production still lacks verified custody, destination and usable receipt. Solabia says the remaining 2 kg Estogel can ship today from its warehouse—not that it has shipped. Keep that separate from the prior 4 kg partial’s old-address exception. SOCRI’s prior proof request and balance reconciliation remain open; overdue days cannot be verified from old estimates.",
+    "Facilities and production need utility-issued continuity confirmation. The notice threatens shutoff on or after Monday, December 21, three days away. Today is the last business day before that threshold; the payment/transfer claim is not clearance."
   ],
   "team": [
     {
       "name": "Purchasing",
-      "status": "Initial and revised substantive reports delivered before original12:11:52.070Z; sole combined repair consumed. Email/owner evidence attributed, not independent audit; collection closed."
+      "status": "Initial and revised substantive reports delivered before original12:12:12.242Z; sole combined repair consumed12:09:49.123Z. Email/owner assessment attributed, not independent source audit; collection closed12:11:21Z."
     },
     {
       "name": "Email",
-      "status": "Substantive report,28safeoriginals,59draftinventory,45queryledger,58conversationinventory and10newattachmentfindings delivered before original12:11:52.101Z; collection closed."
+      "status": "Substantive report,9safeoriginals,60draftinventory,46queryledger,57conversationinventory and6newattachmentfindings delivered before original12:12:12.275Z; collection closed."
     }
   ],
   "pipeline": null,
   "pipelineDeals": [],
-  "noise": "58 lower-ranked anchored conversations reviewed; not cleared and not a complete backlog census.",
+  "noise": "57 lower-ranked anchored conversations reviewed; not cleared and not a complete backlog census.",
   "teamMembers": {
     "aidan": {
       "display_name": "Aidan",
@@ -53,7 +53,7 @@
       "tasks": [
         "Silk: obtain lot-specific QA disposition",
         "SOCRI + Estogel: verify shipment custody and destination",
-        "Consumers Energy: obtain written shutoff prevention"
+        "Consumers Energy: secure written shutoff prevention before the weekend"
       ],
       "notes": "Read-only review; no commercial commitments or operational changes."
     }
@@ -61,28 +61,28 @@
   "revenueActions": [
     {
       "title": "Silk: obtain lot-specific QA disposition",
-      "why": "QA and fulfillment still need reconciled tests, batch records and shipment trace for both lots. The November 13 discrepancies are 34 calendar days old; CRM availability is not human release.",
+      "why": "QA and fulfillment still need reconciled tests, batch records and shipment trace for both lots. The November 13 discrepancies are 35 calendar days old; CRM availability is not human release.",
       "owner": "Proposed: Aidan with Aaron, Evelyn and human Sam",
-      "timing": "Today, December 17, before further fulfillment reliance; 34 days since the recorded discrepancies",
+      "timing": "Today, December 18, before further fulfillment reliance; 35 days since the recorded discrepancies",
       "send": "Aaron and Evelyn, meet Sam at the Silk stock today and document the authorized disposition for both lots before further fulfillment.",
       "est_value": "UNVERIFIED",
       "value": "Operational continuity"
     },
     {
       "title": "SOCRI + Estogel: verify shipment custody and destination",
-      "why": "Production still lacks verified inbound dates and usable receipt. SOCRI now requests balance-payment proof, not another payment or a confirmed shipment hold. Estogel’s old-address exception remains unresolved; prior December 15/16 estimates are not accepted delivery commitments.",
+      "why": "Production still lacks verified custody, destination and usable receipt. Solabia says the remaining 2 kg Estogel can ship today from its warehouse—not that it has shipped. Keep that separate from the prior 4 kg partial’s old-address exception. SOCRI’s prior proof request and balance reconciliation remain open; overdue days cannot be verified from old estimates.",
       "owner": "Proposed: Aidan with logistics, receiving, QA and authorized Finance",
-      "timing": "Today, December 17, before production reliance; original carrier commitment unverified, so days overdue unknown",
-      "send": "Logistics, verify custody, current ETA, destination and contents separately for both shipments today; Finance, match SOCRI’s proof request to existing payment and reconcile the balance before any retry.",
+      "timing": "Today, December 18, before production reliance; carrier commitments unverified, so days overdue unknown",
+      "send": "Logistics, obtain actual dispatch and correct-destination evidence for Estogel’s remaining 2 kg today, and verify custody and destination separately for the prior 4 kg and SOCRI; Finance, reconcile existing SOCRI payment before any retry.",
       "est_value": "UNVERIFIED",
       "value": "Operational continuity"
     },
     {
-      "title": "Consumers Energy: obtain written shutoff prevention",
-      "why": "Facilities and production need utility-issued continuity confirmation. The notice threatens shutoff on or after December 21, four days away; the payment/transfer claim does not establish posting, rescission or completed transfer.",
+      "title": "Consumers Energy: secure written shutoff prevention before the weekend",
+      "why": "Facilities and production need utility-issued continuity confirmation. The notice threatens shutoff on or after Monday, December 21, three days away. Today is the last business day before that threshold; the payment/transfer claim is not clearance.",
       "owner": "Proposed: Aidan with facilities and authorized Finance",
-      "timing": "Today, December 17, ahead of the December 21 threshold in four calendar days; not yet past that threshold",
-      "send": "Facilities and Finance, obtain Consumers Energy confirmation today that service remains active, shutoff is prevented and the transfer is safely arranged; reconcile existing payment before any retry.",
+      "timing": "Today, Friday December 18, before the weekend; December 21 threshold in three calendar days, not yet past",
+      "send": "Facilities and Finance, obtain Consumers Energy confirmation before the weekend that service remains active, shutoff is prevented and the transfer is safely arranged; reconcile existing payment before any retry.",
       "est_value": "UNVERIFIED",
       "value": "Operational continuity"
     }
@@ -91,40 +91,40 @@
     {
       "rank": 1,
       "title": "Silk: obtain lot-specific QA disposition",
-      "why": "QA and fulfillment still need reconciled tests, batch records and shipment trace for both lots. The November 13 discrepancies are 34 calendar days old; CRM availability is not human release.",
+      "why": "QA and fulfillment still need reconciled tests, batch records and shipment trace for both lots. The November 13 discrepancies are 35 calendar days old; CRM availability is not human release.",
       "owner": "Proposed: Aidan with Aaron, Evelyn and human Sam",
-      "due": "Today, December 17, before further fulfillment reliance; 34 days since the recorded discrepancies",
+      "due": "Today, December 18, before further fulfillment reliance; 35 days since the recorded discrepancies",
       "priority": "high",
       "revenue": "Operational continuity"
     },
     {
       "rank": 2,
       "title": "SOCRI + Estogel: verify shipment custody and destination",
-      "why": "Production still lacks verified inbound dates and usable receipt. SOCRI now requests balance-payment proof, not another payment or a confirmed shipment hold. Estogel’s old-address exception remains unresolved; prior December 15/16 estimates are not accepted delivery commitments.",
+      "why": "Production still lacks verified custody, destination and usable receipt. Solabia says the remaining 2 kg Estogel can ship today from its warehouse—not that it has shipped. Keep that separate from the prior 4 kg partial’s old-address exception. SOCRI’s prior proof request and balance reconciliation remain open; overdue days cannot be verified from old estimates.",
       "owner": "Proposed: Aidan with logistics, receiving, QA and authorized Finance",
-      "due": "Today, December 17, before production reliance; original carrier commitment unverified, so days overdue unknown",
+      "due": "Today, December 18, before production reliance; carrier commitments unverified, so days overdue unknown",
       "priority": "high",
       "revenue": "Operational continuity"
     },
     {
       "rank": 3,
-      "title": "Consumers Energy: obtain written shutoff prevention",
-      "why": "Facilities and production need utility-issued continuity confirmation. The notice threatens shutoff on or after December 21, four days away; the payment/transfer claim does not establish posting, rescission or completed transfer.",
+      "title": "Consumers Energy: secure written shutoff prevention before the weekend",
+      "why": "Facilities and production need utility-issued continuity confirmation. The notice threatens shutoff on or after Monday, December 21, three days away. Today is the last business day before that threshold; the payment/transfer claim is not clearance.",
       "owner": "Proposed: Aidan with facilities and authorized Finance",
-      "due": "Today, December 17, ahead of the December 21 threshold in four calendar days; not yet past that threshold",
+      "due": "Today, Friday December 18, before the weekend; December 21 threshold in three calendar days, not yet past",
       "priority": "high",
       "revenue": "Operational continuity"
     }
   ],
   "pipelineStat": {
-    "note": "2 calendar entries over the next 96 hours, both today: nearest 10:00 AM Eastern; one tentative and one busy. CRM: 1 dated task today and 5 tomorrow. Calendar status is not attendance or commissioning.",
+    "note": "2 tentative calendar entries over the next 96 hours; nearest Monday, December 21 at 9:30 AM Eastern. No calendar entries today. CRM: 5 dated tasks today and none tomorrow. Invitation status is not attendance.",
     "open_purchase_orders": null,
     "open_purchase_orders_value": "UNVERIFIED",
     "long_lead_items": [],
     "unverified_raw_material_prices": [],
     "overdue_purchasing_tasks": [],
     "suppliers_awaiting_response": "UNVERIFIED",
-    "last_verified": "2026-12-17T12:12:02.397Z"
+    "last_verified": "2026-12-18T12:11:56.949Z"
   },
   "purchasingIntelligence": null
 }
