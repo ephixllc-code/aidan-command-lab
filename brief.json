@@ -1,46 +1,46 @@
 {
-  "date": "2026-12-20",
-  "ts": "2026-12-20T12:09:01.888Z",
+  "date": "2026-12-21",
+  "ts": "2026-12-21T12:11:32.430Z",
   "brief": [
     {
-      "t": "START HERE: Bring Aaron, Evelyn and Sam to the physical Silk stock with both lots’ controlled release records.",
+      "t": "START HERE: Call Consumers Energy with Finance and obtain written confirmation that today’s shutoff risk is prevented.",
       "hot": true
     },
     {
-      "t": "ACT NOW 1: Silk: obtain lot-specific QA disposition. QA and fulfillment still need reconciled tests, batch records and shipment trace for both Silk lots. The November 13 discrepancies are 37 calendar days old; automatic CRM availability is not authorized human release. Broader testing-evidence gaps remain attributed, not confirmed product failures. Owner: Proposed: Aidan with Aaron, Evelyn and human Sam. Due: Today, December 20, before further fulfillment reliance; discrepancies 37 calendar days old. Suggested internal message (not sent by this review): Aaron and Evelyn, meet Sam at the Silk stock today, document the authorized disposition for both lots before fulfillment, and assign qualified QA ownership for the newly reported testing-evidence gaps.",
+      "t": "ACT NOW 1: Consumers Energy: confirm service continuity now. Facilities and production need utility-issued clearance. The notice permits shutoff on or after TODAY, December 21; no utility rescission or continuity confirmation is verified. This is the notice threshold, not proof that power has been cut. Owner: Proposed: Aidan with facilities and authorized Finance. Due: Now, Monday December 21; notice threshold today, exact cutoff unknown. Suggested internal message (not sent by this review): Facilities and Finance, call Consumers Energy now and obtain written confirmation that service remains active, shutoff is prevented and the transfer is safely arranged; reconcile existing payment before any retry.",
       "hot": true
     },
     {
-      "t": "ACT NOW 2: SOCRI + Estogel: verify custody and correct destination. Production still lacks verified custody and usable receipt. New Solabia-linked FedEx label 387057174450 again names Wixom, estimates December 22 and says shipment information sent—not carrier acceptance. Material/net quantity and linkage to remaining 2 kg are unconfirmed; prior 4 kg stays separate. SOCRI repeats its balance assertion, not independent settlement or a shipment hold; the EUR0.10 invoice discrepancy remains. Verified overdue days unknown. Owner: Proposed: Aidan with logistics, receiving, QA and authorized Finance. Due: Today, December 20, before production reliance; verified overdue days unknown. Suggested internal message (not sent by this review): Logistics, verify and resolve the new Solabia label’s Wixom destination, contents and carrier custody today; reconcile the remaining 2 kg and prior 4 kg separately, and verify SOCRI movement while Finance matches existing payment before any retry.",
+      "t": "ACT NOW 2: Silk: obtain lot-specific QA disposition. QA and fulfillment still need reconciled tests, batch records and shipment trace for both lots. November 13 discrepancies are 38 calendar days old; automatic CRM availability is not authorized human release. Broader testing-evidence concerns remain attributed, not confirmed product failures. Owner: Proposed: Aidan with Aaron, Evelyn and human Sam. Due: Today, December 21, before further fulfillment reliance; discrepancies 38 days old. Suggested internal message (not sent by this review): Aaron and Evelyn, meet Sam at the physical Silk stock today and document both lots’ authorized QA disposition before fulfillment, with qualified ownership of the testing-evidence gaps.",
       "hot": true
     },
     {
-      "t": "ACT NOW 3: Consumers Energy: secure written shutoff prevention before tomorrow. Facilities and production need utility-issued continuity confirmation. The notice threatens shutoff on or after Monday, December 21—tomorrow, one day away. Payment and transfer claims do not establish clearance. Owner: Proposed: Aidan with facilities and authorized Finance. Due: Today, Sunday December 20, before tomorrow’s threshold; not yet past. Suggested internal message (not sent by this review): Facilities and Finance, obtain Consumers Energy confirmation today that service remains active, tomorrow’s shutoff risk is prevented and the transfer is safely arranged; reconcile existing payment before any retry.",
+      "t": "ACT NOW 3: SOCRI + Estogel: verify custody and correct destination. Production still lacks verified movement and usable receipt. The latest Solabia-linked label names Wixom and shows information sent, not carrier acceptance; contents and remaining-2-kg linkage are unconfirmed. Prior 4 kg stays separate. SOCRI’s balance assertion is not settlement or shipment-hold proof; the EUR0.10 discrepancy remains. Verified overdue days unknown. Owner: Proposed: Aidan with logistics, receiving, QA and authorized Finance. Due: Today, December 21, before production reliance; verified overdue days unknown. Suggested internal message (not sent by this review): Logistics, verify each consignment’s contents, correct destination and carrier custody today; reconcile both Estogel consignments separately while Finance matches SOCRI’s existing payment and balance discrepancy before any retry.",
       "hot": true
     }
   ],
   "next": [
-    "Recommendation: Close Silk’s controlled disposition first. Proposed owners are not confirmed assignments; suggested messages have not been sent.",
-    "Scheduled: 3 tentative calendar entries within four days; nearest tomorrow, Monday December 21 at 9:30 AM Eastern. None today. CRM: no dated tasks today, 2 tomorrow and 2 Tuesday. Invitations and rescheduled tasks do not prove attendance or completion.",
+    "Recommendation: Confirm facility power continuity first because the shutoff-notice threshold is today, then close Silk’s controlled disposition. Proposed owners are not confirmed assignments; suggested messages have not been sent.",
+    "Scheduled: 4 tentative calendar entries within four days; nearest today at 9:30 AM Eastern, with another at 11 AM. CRM: 2 dated tasks today, 2 tomorrow, none Wednesday. Invitations and task dates do not prove attendance or completion.",
     "Noise: 73 lower-ranked anchored conversations reviewed; not cleared and not a complete backlog census.",
-    "Ranking unchanged: Silk → SOCRI + Estogel → Consumers Energy. IPFS remains displaced, not cleared.",
-    "Sources: Aidan’s Outlook, direct named-Aidan CRM, calendar and attributed Purchasing assessment (zero independent Purchasing source queries). Email: 12 fresh Inbox + 0 Sent; 978 full bodies, 57 queries, 0 capped, 0 query/0 body errors. All 60 draft full bodies/compared fields unchanged; 0 new/0 absent; unsent holds persist. Four repeated older afternoon queries are not extra coverage; older awaiting-reply review targeted, not exhaustive. No new/materially changed attachment metadata in retrieved union, no downloads/text/visual inspections today. Technical originals withheld; broader QA concern is attributed safe summary, not product failure finding. WhatsApp freshly QR-signed-out, unread unavailable. No operational actions."
+    "Consumers moves from third to first because its facility-wide shutoff-notice threshold is today; Silk and SOCRI + Estogel remain in the top three. IPFS remains displaced, not cleared.",
+    "Sources: Aidan’s Outlook, restored named-Aidan CRM, calendar and attributed Purchasing assessment (zero independent Purchasing source queries). 13 fresh Inbox + 0 Sent; 990 full bodies, 64 queries, 0 capped, 0 query/0 body errors. 60 saved draft full bodies/compared fields unchanged, 0 new/0 absent; unsent holds persist. 9 repeated query signatures are not extra coverage; older awaiting-reply review targeted, not exhaustive. One new billing PDF metadata record not inspected; no downloads/text/visual attachment inspections. Technical originals withheld; broader QA concern attributed, not confirmed product failure. WhatsApp freshly QR-signed-out, unread unavailable. No operational actions."
   ],
   "kb": [],
-  "signal": "Close Silk’s controlled disposition first. Proposed owners are not confirmed assignments; suggested messages have not been sent.",
+  "signal": "Confirm facility power continuity first because the shutoff-notice threshold is today, then close Silk’s controlled disposition. Proposed owners are not confirmed assignments; suggested messages have not been sent.",
   "redflags": [
-    "QA and fulfillment still need reconciled tests, batch records and shipment trace for both Silk lots. The November 13 discrepancies are 37 calendar days old; automatic CRM availability is not authorized human release. Broader testing-evidence gaps remain attributed, not confirmed product failures.",
-    "Production still lacks verified custody and usable receipt. New Solabia-linked FedEx label 387057174450 again names Wixom, estimates December 22 and says shipment information sent—not carrier acceptance. Material/net quantity and linkage to remaining 2 kg are unconfirmed; prior 4 kg stays separate. SOCRI repeats its balance assertion, not independent settlement or a shipment hold; the EUR0.10 invoice discrepancy remains. Verified overdue days unknown.",
-    "Facilities and production need utility-issued continuity confirmation. The notice threatens shutoff on or after Monday, December 21—tomorrow, one day away. Payment and transfer claims do not establish clearance."
+    "Facilities and production need utility-issued clearance. The notice permits shutoff on or after TODAY, December 21; no utility rescission or continuity confirmation is verified. This is the notice threshold, not proof that power has been cut.",
+    "QA and fulfillment still need reconciled tests, batch records and shipment trace for both lots. November 13 discrepancies are 38 calendar days old; automatic CRM availability is not authorized human release. Broader testing-evidence concerns remain attributed, not confirmed product failures.",
+    "Production still lacks verified movement and usable receipt. The latest Solabia-linked label names Wixom and shows information sent, not carrier acceptance; contents and remaining-2-kg linkage are unconfirmed. Prior 4 kg stays separate. SOCRI’s balance assertion is not settlement or shipment-hold proof; the EUR0.10 discrepancy remains. Verified overdue days unknown."
   ],
   "team": [
     {
       "name": "Purchasing",
-      "status": "Initial and sole revised substantive reports before original strict deadline; collection closed 2026-12-20T12:08:14.132202+00:00. Zero independent private-source queries; attributes actual Email/owner evidence. One combined repair consumed."
+      "status": "Initial and sole revised substantive reports received within original strict deadline; collection closed 2026-12-21T12:10:02.023981+00:00. Zero independent private-source queries, actual supplied Email/owner evidence attributed. One combined repair consumed."
     },
     {
       "name": "Email",
-      "status": "Substantive report,2 selected supplier originals,60 full draft inventory/field comparison,57 query ledger,73 bounded conversation inventory and fresh/carried headers delivered; collection closed. Full inventories available to owner, omitted from bounded Purchasing repair; no new attachment inspections."
+      "status": "Substantive full report, safe VEVOR authored source/exact headers, full60draft comparison,64query ledger and73bounded lower inventory delivered. No top-three clearance; timely VEVOR reply corrects prior elapsed-window shorthand, product identity mismatch unresolved. Full inventories available to owner, bounded Purchasing repair omissions disclosed."
     }
   ],
   "pipeline": null,
@@ -49,40 +49,40 @@
   "teamMembers": {
     "aidan": {
       "display_name": "Aidan",
-      "top_task": "Silk: obtain lot-specific QA disposition",
+      "top_task": "Consumers Energy: confirm service continuity now",
       "tasks": [
+        "Consumers Energy: confirm service continuity now",
         "Silk: obtain lot-specific QA disposition",
-        "SOCRI + Estogel: verify custody and correct destination",
-        "Consumers Energy: secure written shutoff prevention before tomorrow"
+        "SOCRI + Estogel: verify custody and correct destination"
       ],
       "notes": "Read-only review; no commercial commitments or operational changes."
     }
   },
   "revenueActions": [
     {
+      "title": "Consumers Energy: confirm service continuity now",
+      "why": "Facilities and production need utility-issued clearance. The notice permits shutoff on or after TODAY, December 21; no utility rescission or continuity confirmation is verified. This is the notice threshold, not proof that power has been cut.",
+      "owner": "Proposed: Aidan with facilities and authorized Finance",
+      "timing": "Now, Monday December 21; notice threshold today, exact cutoff unknown",
+      "send": "Facilities and Finance, call Consumers Energy now and obtain written confirmation that service remains active, shutoff is prevented and the transfer is safely arranged; reconcile existing payment before any retry.",
+      "est_value": "UNVERIFIED",
+      "value": "Operational continuity"
+    },
+    {
       "title": "Silk: obtain lot-specific QA disposition",
-      "why": "QA and fulfillment still need reconciled tests, batch records and shipment trace for both Silk lots. The November 13 discrepancies are 37 calendar days old; automatic CRM availability is not authorized human release. Broader testing-evidence gaps remain attributed, not confirmed product failures.",
+      "why": "QA and fulfillment still need reconciled tests, batch records and shipment trace for both lots. November 13 discrepancies are 38 calendar days old; automatic CRM availability is not authorized human release. Broader testing-evidence concerns remain attributed, not confirmed product failures.",
       "owner": "Proposed: Aidan with Aaron, Evelyn and human Sam",
-      "timing": "Today, December 20, before further fulfillment reliance; discrepancies 37 calendar days old",
-      "send": "Aaron and Evelyn, meet Sam at the Silk stock today, document the authorized disposition for both lots before fulfillment, and assign qualified QA ownership for the newly reported testing-evidence gaps.",
+      "timing": "Today, December 21, before further fulfillment reliance; discrepancies 38 days old",
+      "send": "Aaron and Evelyn, meet Sam at the physical Silk stock today and document both lots’ authorized QA disposition before fulfillment, with qualified ownership of the testing-evidence gaps.",
       "est_value": "UNVERIFIED",
       "value": "Operational continuity"
     },
     {
       "title": "SOCRI + Estogel: verify custody and correct destination",
-      "why": "Production still lacks verified custody and usable receipt. New Solabia-linked FedEx label 387057174450 again names Wixom, estimates December 22 and says shipment information sent—not carrier acceptance. Material/net quantity and linkage to remaining 2 kg are unconfirmed; prior 4 kg stays separate. SOCRI repeats its balance assertion, not independent settlement or a shipment hold; the EUR0.10 invoice discrepancy remains. Verified overdue days unknown.",
+      "why": "Production still lacks verified movement and usable receipt. The latest Solabia-linked label names Wixom and shows information sent, not carrier acceptance; contents and remaining-2-kg linkage are unconfirmed. Prior 4 kg stays separate. SOCRI’s balance assertion is not settlement or shipment-hold proof; the EUR0.10 discrepancy remains. Verified overdue days unknown.",
       "owner": "Proposed: Aidan with logistics, receiving, QA and authorized Finance",
-      "timing": "Today, December 20, before production reliance; verified overdue days unknown",
-      "send": "Logistics, verify and resolve the new Solabia label’s Wixom destination, contents and carrier custody today; reconcile the remaining 2 kg and prior 4 kg separately, and verify SOCRI movement while Finance matches existing payment before any retry.",
-      "est_value": "UNVERIFIED",
-      "value": "Operational continuity"
-    },
-    {
-      "title": "Consumers Energy: secure written shutoff prevention before tomorrow",
-      "why": "Facilities and production need utility-issued continuity confirmation. The notice threatens shutoff on or after Monday, December 21—tomorrow, one day away. Payment and transfer claims do not establish clearance.",
-      "owner": "Proposed: Aidan with facilities and authorized Finance",
-      "timing": "Today, Sunday December 20, before tomorrow’s threshold; not yet past",
-      "send": "Facilities and Finance, obtain Consumers Energy confirmation today that service remains active, tomorrow’s shutoff risk is prevented and the transfer is safely arranged; reconcile existing payment before any retry.",
+      "timing": "Today, December 21, before production reliance; verified overdue days unknown",
+      "send": "Logistics, verify each consignment’s contents, correct destination and carrier custody today; reconcile both Estogel consignments separately while Finance matches SOCRI’s existing payment and balance discrepancy before any retry.",
       "est_value": "UNVERIFIED",
       "value": "Operational continuity"
     }
@@ -90,41 +90,41 @@
   "topTasks": [
     {
       "rank": 1,
-      "title": "Silk: obtain lot-specific QA disposition",
-      "why": "QA and fulfillment still need reconciled tests, batch records and shipment trace for both Silk lots. The November 13 discrepancies are 37 calendar days old; automatic CRM availability is not authorized human release. Broader testing-evidence gaps remain attributed, not confirmed product failures.",
-      "owner": "Proposed: Aidan with Aaron, Evelyn and human Sam",
-      "due": "Today, December 20, before further fulfillment reliance; discrepancies 37 calendar days old",
+      "title": "Consumers Energy: confirm service continuity now",
+      "why": "Facilities and production need utility-issued clearance. The notice permits shutoff on or after TODAY, December 21; no utility rescission or continuity confirmation is verified. This is the notice threshold, not proof that power has been cut.",
+      "owner": "Proposed: Aidan with facilities and authorized Finance",
+      "due": "Now, Monday December 21; notice threshold today, exact cutoff unknown",
       "priority": "high",
       "revenue": "Operational continuity"
     },
     {
       "rank": 2,
-      "title": "SOCRI + Estogel: verify custody and correct destination",
-      "why": "Production still lacks verified custody and usable receipt. New Solabia-linked FedEx label 387057174450 again names Wixom, estimates December 22 and says shipment information sent—not carrier acceptance. Material/net quantity and linkage to remaining 2 kg are unconfirmed; prior 4 kg stays separate. SOCRI repeats its balance assertion, not independent settlement or a shipment hold; the EUR0.10 invoice discrepancy remains. Verified overdue days unknown.",
-      "owner": "Proposed: Aidan with logistics, receiving, QA and authorized Finance",
-      "due": "Today, December 20, before production reliance; verified overdue days unknown",
+      "title": "Silk: obtain lot-specific QA disposition",
+      "why": "QA and fulfillment still need reconciled tests, batch records and shipment trace for both lots. November 13 discrepancies are 38 calendar days old; automatic CRM availability is not authorized human release. Broader testing-evidence concerns remain attributed, not confirmed product failures.",
+      "owner": "Proposed: Aidan with Aaron, Evelyn and human Sam",
+      "due": "Today, December 21, before further fulfillment reliance; discrepancies 38 days old",
       "priority": "high",
       "revenue": "Operational continuity"
     },
     {
       "rank": 3,
-      "title": "Consumers Energy: secure written shutoff prevention before tomorrow",
-      "why": "Facilities and production need utility-issued continuity confirmation. The notice threatens shutoff on or after Monday, December 21—tomorrow, one day away. Payment and transfer claims do not establish clearance.",
-      "owner": "Proposed: Aidan with facilities and authorized Finance",
-      "due": "Today, Sunday December 20, before tomorrow’s threshold; not yet past",
+      "title": "SOCRI + Estogel: verify custody and correct destination",
+      "why": "Production still lacks verified movement and usable receipt. The latest Solabia-linked label names Wixom and shows information sent, not carrier acceptance; contents and remaining-2-kg linkage are unconfirmed. Prior 4 kg stays separate. SOCRI’s balance assertion is not settlement or shipment-hold proof; the EUR0.10 discrepancy remains. Verified overdue days unknown.",
+      "owner": "Proposed: Aidan with logistics, receiving, QA and authorized Finance",
+      "due": "Today, December 21, before production reliance; verified overdue days unknown",
       "priority": "high",
       "revenue": "Operational continuity"
     }
   ],
   "pipelineStat": {
-    "note": "3 tentative calendar entries within four days; nearest tomorrow, Monday December 21 at 9:30 AM Eastern. None today. CRM: no dated tasks today, 2 tomorrow and 2 Tuesday. Invitations and rescheduled tasks do not prove attendance or completion.",
+    "note": "4 tentative calendar entries within four days; nearest today at 9:30 AM Eastern, with another at 11 AM. CRM: 2 dated tasks today, 2 tomorrow, none Wednesday. Invitations and task dates do not prove attendance or completion.",
     "open_purchase_orders": null,
     "open_purchase_orders_value": "UNVERIFIED",
     "long_lead_items": [],
     "unverified_raw_material_prices": [],
     "overdue_purchasing_tasks": [],
     "suppliers_awaiting_response": "UNVERIFIED",
-    "last_verified": "2026-12-20T12:09:01.888Z"
+    "last_verified": "2026-12-21T12:11:32.430Z"
   },
   "purchasingIntelligence": null
 }
