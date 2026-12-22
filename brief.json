@@ -1,59 +1,59 @@
 {
-  "date": "2026-12-21",
-  "ts": "2026-12-21T12:11:32.430Z",
+  "date": "2026-12-22",
+  "ts": "2026-12-22T12:13:47.710Z",
   "brief": [
     {
-      "t": "START HERE: Call Consumers Energy with Finance and obtain written confirmation that today’s shutoff risk is prevented.",
+      "t": "START HERE: Call Consumers Energy with Finance and obtain written confirmation that service is active and shutoff is prevented.",
       "hot": true
     },
     {
-      "t": "ACT NOW 1: Consumers Energy: confirm service continuity now. Facilities and production need utility-issued clearance. The notice permits shutoff on or after TODAY, December 21; no utility rescission or continuity confirmation is verified. This is the notice threshold, not proof that power has been cut. Owner: Proposed: Aidan with facilities and authorized Finance. Due: Now, Monday December 21; notice threshold today, exact cutoff unknown. Suggested internal message (not sent by this review): Facilities and Finance, call Consumers Energy now and obtain written confirmation that service remains active, shutoff is prevented and the transfer is safely arranged; reconcile existing payment before any retry.",
+      "t": "ACT NOW 1: Consumers Energy: confirm service continuity now. Facilities and production need utility-issued clearance. The shutoff threshold passed one day ago. The new bill’s December 30 ordinary due date does not extend the separate December 21 shutoff notice; actual outage remains unconfirmed. Owner: Aidan with Facilities and human Finance (proposed). Due: Today, December 22; notice threshold passed 1 day ago, actual shutoff unknown. Suggested internal message (not sent by this review): Facilities and Finance, call Consumers Energy now and obtain written confirmation that service is active, shutoff is prevented and the transfer is safely arranged; reconcile existing payment before any retry.",
       "hot": true
     },
     {
-      "t": "ACT NOW 2: Silk: obtain lot-specific QA disposition. QA and fulfillment still need reconciled tests, batch records and shipment trace for both lots. November 13 discrepancies are 38 calendar days old; automatic CRM availability is not authorized human release. Broader testing-evidence concerns remain attributed, not confirmed product failures. Owner: Proposed: Aidan with Aaron, Evelyn and human Sam. Due: Today, December 21, before further fulfillment reliance; discrepancies 38 days old. Suggested internal message (not sent by this review): Aaron and Evelyn, meet Sam at the physical Silk stock today and document both lots’ authorized QA disposition before fulfillment, with qualified ownership of the testing-evidence gaps.",
+      "t": "ACT NOW 2: Silk: obtain authorized lot-specific QA disposition today. QA and fulfillment still need reconciled tests, batch records and shipment trace. November 13 discrepancies are 39 days old; automatic CRM availability is not human QA release. Owner: Aidan with Aaron, Evelyn and human Sam (proposed). Due: Today, December 22; discrepancies 39 calendar days old. Suggested internal message (not sent by this review): Aaron and Evelyn, meet Sam at the physical Silk stock today and document both lots’ authorized QA disposition and shipment trace before further fulfillment.",
       "hot": true
     },
     {
-      "t": "ACT NOW 3: SOCRI + Estogel: verify custody and correct destination. Production still lacks verified movement and usable receipt. The latest Solabia-linked label names Wixom and shows information sent, not carrier acceptance; contents and remaining-2-kg linkage are unconfirmed. Prior 4 kg stays separate. SOCRI’s balance assertion is not settlement or shipment-hold proof; the EUR0.10 discrepancy remains. Verified overdue days unknown. Owner: Proposed: Aidan with logistics, receiving, QA and authorized Finance. Due: Today, December 21, before production reliance; verified overdue days unknown. Suggested internal message (not sent by this review): Logistics, verify each consignment’s contents, correct destination and carrier custody today; reconcile both Estogel consignments separately while Finance matches SOCRI’s existing payment and balance discrepancy before any retry.",
+      "t": "ACT NOW 3: Verify yesterday’s promised overnight shipment. The Outlook review records Aidan’s December 21 Sent promise to overnight the customer material that day, superseding the earlier request-only status. Warehouse and the customer owner need actual dispatch evidence; the promised day passed 1 day ago, but failed delivery is not established. Owner: Aidan with Warehouse/Logistics and human Sam for customer communication (proposed). Due: Today, December 22; promised dispatch day passed 1 day ago, execution unknown. Suggested internal message (not sent by this review): Warehouse, retrieve the packed contents, destination, carrier acceptance and tracking for the material I promised to overnight December 21, and bring any unfulfilled commitment to Sam and me today before another customer promise.",
       "hot": true
     }
   ],
   "next": [
-    "Recommendation: Confirm facility power continuity first because the shutoff-notice threshold is today, then close Silk’s controlled disposition. Proposed owners are not confirmed assignments; suggested messages have not been sent.",
-    "Scheduled: 4 tentative calendar entries within four days; nearest today at 9:30 AM Eastern, with another at 11 AM. CRM: 2 dated tasks today, 2 tomorrow, none Wednesday. Invitations and task dates do not prove attendance or completion.",
-    "Noise: 73 lower-ranked anchored conversations reviewed; not cleared and not a complete backlog census.",
-    "Consumers moves from third to first because its facility-wide shutoff-notice threshold is today; Silk and SOCRI + Estogel remain in the top three. IPFS remains displaced, not cleared.",
-    "Sources: Aidan’s Outlook, restored named-Aidan CRM, calendar and attributed Purchasing assessment (zero independent Purchasing source queries). 13 fresh Inbox + 0 Sent; 990 full bodies, 64 queries, 0 capped, 0 query/0 body errors. 60 saved draft full bodies/compared fields unchanged, 0 new/0 absent; unsent holds persist. 9 repeated query signatures are not extra coverage; older awaiting-reply review targeted, not exhaustive. One new billing PDF metadata record not inspected; no downloads/text/visual attachment inspections. Technical originals withheld; broader QA concern attributed, not confirmed product failure. WhatsApp freshly QR-signed-out, unread unavailable. No operational actions."
+    "Recommendation: Obtain utility-issued continuity confirmation first, then close Silk’s controlled QA disposition; proposed owners and suggested messages are not accepted assignments or sent communications.",
+    "Scheduled: 3 tentative calendar entries within four days; nearest today at 10:30 AM Eastern, then 11:30 AM. CRM: 2 dated tasks today, 1 tomorrow, none Thursday. Invitations and task dates do not prove attendance or completion.",
+    "Noise: 77 lower-ranked anchored conversations reviewed; expanded filter, not directly comparable to yesterday and not a complete backlog census or clearance.",
+    "The newly verified overnight promise displaces SOCRI and Estogel from third because it is an explicit customer commitment with a past dispatch date; their custody, destination and QA gates remain open. IPFS also remains displaced, not cleared.",
+    "Sources: Aidan’s Outlook, named-Aidan CRM, calendar and attributed Purchasing assessment (zero independent Purchasing private-source queries). 53 fresh Inbox + 4 Sent; 1032 full bodies, 72 queries, 0 capped, 0 query/0 body errors. 15 repeated signatures not extra coverage; older review targeted, nonexhaustive. 60 draft full bodies and compared fields unchanged, 0 new/0 missing; holds persist, no rendering/approval inferred. Four changed downloads; utility two pages visually inspected, others text including embedded BLI PDF; eight technical attachments metadata-only withheld. Overnight commitment is safe attributed Email summary; customer technical original withheld. WhatsApp freshly QR-signed-out, unread unavailable. No operational actions."
   ],
   "kb": [],
-  "signal": "Confirm facility power continuity first because the shutoff-notice threshold is today, then close Silk’s controlled disposition. Proposed owners are not confirmed assignments; suggested messages have not been sent.",
+  "signal": "Obtain utility-issued continuity confirmation first, then close Silk’s controlled QA disposition; proposed owners and suggested messages are not accepted assignments or sent communications.",
   "redflags": [
-    "Facilities and production need utility-issued clearance. The notice permits shutoff on or after TODAY, December 21; no utility rescission or continuity confirmation is verified. This is the notice threshold, not proof that power has been cut.",
-    "QA and fulfillment still need reconciled tests, batch records and shipment trace for both lots. November 13 discrepancies are 38 calendar days old; automatic CRM availability is not authorized human release. Broader testing-evidence concerns remain attributed, not confirmed product failures.",
-    "Production still lacks verified movement and usable receipt. The latest Solabia-linked label names Wixom and shows information sent, not carrier acceptance; contents and remaining-2-kg linkage are unconfirmed. Prior 4 kg stays separate. SOCRI’s balance assertion is not settlement or shipment-hold proof; the EUR0.10 discrepancy remains. Verified overdue days unknown."
+    "Facilities and production need utility-issued clearance. The shutoff threshold passed one day ago. The new bill’s December 30 ordinary due date does not extend the separate December 21 shutoff notice; actual outage remains unconfirmed.",
+    "QA and fulfillment still need reconciled tests, batch records and shipment trace. November 13 discrepancies are 39 days old; automatic CRM availability is not human QA release.",
+    "The Outlook review records Aidan’s December 21 Sent promise to overnight the customer material that day, superseding the earlier request-only status. Warehouse and the customer owner need actual dispatch evidence; the promised day passed 1 day ago, but failed delivery is not established."
   ],
   "team": [
     {
       "name": "Purchasing",
-      "status": "Initial and sole revised substantive reports received within original strict deadline; collection closed 2026-12-21T12:10:02.023981+00:00. Zero independent private-source queries, actual supplied Email/owner evidence attributed. One combined repair consumed."
+      "status": "Initial and sole revised substantive reports received before original strict deadline; collection closed 2026-12-22T12:12:35.268646+00:00. Zero independent private-source queries, actual Email/owner evidence attributed. One combined repair consumed; recommends prior order, owner explicitly displaces logistics with past-dated overnight promise."
     },
     {
       "name": "Email",
-      "status": "Substantive full report, safe VEVOR authored source/exact headers, full60draft comparison,64query ledger and73bounded lower inventory delivered. No top-three clearance; timely VEVOR reply corrects prior elapsed-window shorthand, product identity mismatch unresolved. Full inventories available to owner, bounded Purchasing repair omissions disclosed."
+      "status": "Actual full report,12safe original/header objects,60draft inventory/comparison,77bounded lower anchors,72query ledger,57fresh/44carried headers and attachment findings delivered. Current Sent overnight commitment supersedes request-only status. No gate clearance; expanded inventory filter disclosed."
     }
   ],
   "pipeline": null,
   "pipelineDeals": [],
-  "noise": "73 lower-ranked anchored conversations reviewed; not cleared and not a complete backlog census.",
+  "noise": "77 lower-ranked anchored conversations reviewed; expanded filter, not directly comparable to yesterday and not a complete backlog census or clearance.",
   "teamMembers": {
     "aidan": {
       "display_name": "Aidan",
       "top_task": "Consumers Energy: confirm service continuity now",
       "tasks": [
         "Consumers Energy: confirm service continuity now",
-        "Silk: obtain lot-specific QA disposition",
-        "SOCRI + Estogel: verify custody and correct destination"
+        "Silk: obtain authorized lot-specific QA disposition today",
+        "Verify yesterday’s promised overnight shipment"
       ],
       "notes": "Read-only review; no commercial commitments or operational changes."
     }
@@ -61,28 +61,28 @@
   "revenueActions": [
     {
       "title": "Consumers Energy: confirm service continuity now",
-      "why": "Facilities and production need utility-issued clearance. The notice permits shutoff on or after TODAY, December 21; no utility rescission or continuity confirmation is verified. This is the notice threshold, not proof that power has been cut.",
-      "owner": "Proposed: Aidan with facilities and authorized Finance",
-      "timing": "Now, Monday December 21; notice threshold today, exact cutoff unknown",
-      "send": "Facilities and Finance, call Consumers Energy now and obtain written confirmation that service remains active, shutoff is prevented and the transfer is safely arranged; reconcile existing payment before any retry.",
+      "why": "Facilities and production need utility-issued clearance. The shutoff threshold passed one day ago. The new bill’s December 30 ordinary due date does not extend the separate December 21 shutoff notice; actual outage remains unconfirmed.",
+      "owner": "Aidan with Facilities and human Finance (proposed)",
+      "timing": "Today, December 22; notice threshold passed 1 day ago, actual shutoff unknown",
+      "send": "Facilities and Finance, call Consumers Energy now and obtain written confirmation that service is active, shutoff is prevented and the transfer is safely arranged; reconcile existing payment before any retry.",
       "est_value": "UNVERIFIED",
       "value": "Operational continuity"
     },
     {
-      "title": "Silk: obtain lot-specific QA disposition",
-      "why": "QA and fulfillment still need reconciled tests, batch records and shipment trace for both lots. November 13 discrepancies are 38 calendar days old; automatic CRM availability is not authorized human release. Broader testing-evidence concerns remain attributed, not confirmed product failures.",
-      "owner": "Proposed: Aidan with Aaron, Evelyn and human Sam",
-      "timing": "Today, December 21, before further fulfillment reliance; discrepancies 38 days old",
-      "send": "Aaron and Evelyn, meet Sam at the physical Silk stock today and document both lots’ authorized QA disposition before fulfillment, with qualified ownership of the testing-evidence gaps.",
+      "title": "Silk: obtain authorized lot-specific QA disposition today",
+      "why": "QA and fulfillment still need reconciled tests, batch records and shipment trace. November 13 discrepancies are 39 days old; automatic CRM availability is not human QA release.",
+      "owner": "Aidan with Aaron, Evelyn and human Sam (proposed)",
+      "timing": "Today, December 22; discrepancies 39 calendar days old",
+      "send": "Aaron and Evelyn, meet Sam at the physical Silk stock today and document both lots’ authorized QA disposition and shipment trace before further fulfillment.",
       "est_value": "UNVERIFIED",
       "value": "Operational continuity"
     },
     {
-      "title": "SOCRI + Estogel: verify custody and correct destination",
-      "why": "Production still lacks verified movement and usable receipt. The latest Solabia-linked label names Wixom and shows information sent, not carrier acceptance; contents and remaining-2-kg linkage are unconfirmed. Prior 4 kg stays separate. SOCRI’s balance assertion is not settlement or shipment-hold proof; the EUR0.10 discrepancy remains. Verified overdue days unknown.",
-      "owner": "Proposed: Aidan with logistics, receiving, QA and authorized Finance",
-      "timing": "Today, December 21, before production reliance; verified overdue days unknown",
-      "send": "Logistics, verify each consignment’s contents, correct destination and carrier custody today; reconcile both Estogel consignments separately while Finance matches SOCRI’s existing payment and balance discrepancy before any retry.",
+      "title": "Verify yesterday’s promised overnight shipment",
+      "why": "The Outlook review records Aidan’s December 21 Sent promise to overnight the customer material that day, superseding the earlier request-only status. Warehouse and the customer owner need actual dispatch evidence; the promised day passed 1 day ago, but failed delivery is not established.",
+      "owner": "Aidan with Warehouse/Logistics and human Sam for customer communication (proposed)",
+      "timing": "Today, December 22; promised dispatch day passed 1 day ago, execution unknown",
+      "send": "Warehouse, retrieve the packed contents, destination, carrier acceptance and tracking for the material I promised to overnight December 21, and bring any unfulfilled commitment to Sam and me today before another customer promise.",
       "est_value": "UNVERIFIED",
       "value": "Operational continuity"
     }
@@ -91,40 +91,40 @@
     {
       "rank": 1,
       "title": "Consumers Energy: confirm service continuity now",
-      "why": "Facilities and production need utility-issued clearance. The notice permits shutoff on or after TODAY, December 21; no utility rescission or continuity confirmation is verified. This is the notice threshold, not proof that power has been cut.",
-      "owner": "Proposed: Aidan with facilities and authorized Finance",
-      "due": "Now, Monday December 21; notice threshold today, exact cutoff unknown",
+      "why": "Facilities and production need utility-issued clearance. The shutoff threshold passed one day ago. The new bill’s December 30 ordinary due date does not extend the separate December 21 shutoff notice; actual outage remains unconfirmed.",
+      "owner": "Aidan with Facilities and human Finance (proposed)",
+      "due": "Today, December 22; notice threshold passed 1 day ago, actual shutoff unknown",
       "priority": "high",
       "revenue": "Operational continuity"
     },
     {
       "rank": 2,
-      "title": "Silk: obtain lot-specific QA disposition",
-      "why": "QA and fulfillment still need reconciled tests, batch records and shipment trace for both lots. November 13 discrepancies are 38 calendar days old; automatic CRM availability is not authorized human release. Broader testing-evidence concerns remain attributed, not confirmed product failures.",
-      "owner": "Proposed: Aidan with Aaron, Evelyn and human Sam",
-      "due": "Today, December 21, before further fulfillment reliance; discrepancies 38 days old",
+      "title": "Silk: obtain authorized lot-specific QA disposition today",
+      "why": "QA and fulfillment still need reconciled tests, batch records and shipment trace. November 13 discrepancies are 39 days old; automatic CRM availability is not human QA release.",
+      "owner": "Aidan with Aaron, Evelyn and human Sam (proposed)",
+      "due": "Today, December 22; discrepancies 39 calendar days old",
       "priority": "high",
       "revenue": "Operational continuity"
     },
     {
       "rank": 3,
-      "title": "SOCRI + Estogel: verify custody and correct destination",
-      "why": "Production still lacks verified movement and usable receipt. The latest Solabia-linked label names Wixom and shows information sent, not carrier acceptance; contents and remaining-2-kg linkage are unconfirmed. Prior 4 kg stays separate. SOCRI’s balance assertion is not settlement or shipment-hold proof; the EUR0.10 discrepancy remains. Verified overdue days unknown.",
-      "owner": "Proposed: Aidan with logistics, receiving, QA and authorized Finance",
-      "due": "Today, December 21, before production reliance; verified overdue days unknown",
+      "title": "Verify yesterday’s promised overnight shipment",
+      "why": "The Outlook review records Aidan’s December 21 Sent promise to overnight the customer material that day, superseding the earlier request-only status. Warehouse and the customer owner need actual dispatch evidence; the promised day passed 1 day ago, but failed delivery is not established.",
+      "owner": "Aidan with Warehouse/Logistics and human Sam for customer communication (proposed)",
+      "due": "Today, December 22; promised dispatch day passed 1 day ago, execution unknown",
       "priority": "high",
       "revenue": "Operational continuity"
     }
   ],
   "pipelineStat": {
-    "note": "4 tentative calendar entries within four days; nearest today at 9:30 AM Eastern, with another at 11 AM. CRM: 2 dated tasks today, 2 tomorrow, none Wednesday. Invitations and task dates do not prove attendance or completion.",
+    "note": "3 tentative calendar entries within four days; nearest today at 10:30 AM Eastern, then 11:30 AM. CRM: 2 dated tasks today, 1 tomorrow, none Thursday. Invitations and task dates do not prove attendance or completion.",
     "open_purchase_orders": null,
     "open_purchase_orders_value": "UNVERIFIED",
     "long_lead_items": [],
     "unverified_raw_material_prices": [],
     "overdue_purchasing_tasks": [],
     "suppliers_awaiting_response": "UNVERIFIED",
-    "last_verified": "2026-12-21T12:11:32.430Z"
+    "last_verified": "2026-12-22T12:13:47.711Z"
   },
   "purchasingIntelligence": null
 }
