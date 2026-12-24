@@ -1,51 +1,51 @@
 {
-  "date": "2026-12-23",
-  "ts": "2026-12-23T12:13:34.544Z",
+  "date": "2026-12-24",
+  "ts": "2026-12-24T12:12:47.554Z",
   "brief": [
     {
       "t": "START HERE: Call Consumers Energy with Finance and obtain written confirmation that service is active and shutoff is prevented.",
       "hot": true
     },
     {
-      "t": "ACT NOW 1: Consumers Energy: confirm service continuity now. Facilities and production need utility-issued clearance. The shutoff threshold passed two days ago; the ordinary December30 bill due date does not extend the December21 notice. Actual outage remains unconfirmed. Owner: Aidan with Facilities and human Finance (proposed). Due: Today, December23; notice threshold passed2calendar days, actual shutoff unknown. Suggested internal message (not sent by this review): Facilities and Finance, call Consumers Energy now and obtain written confirmation that service is active, shutoff is prevented and the transfer is safely arranged; reconcile existing payment before any retry.",
+      "t": "ACT NOW 1: Consumers Energy: confirm service continuity now. Facilities and production need utility-issued clearance. The December21 shutoff threshold passed3calendar days; the ordinary December30 bill does not extend it. Actual outage remains unconfirmed. Owner: Aidan with Facilities and human Finance (proposed). Due: Today, December24; notice threshold3calendar dayspast, actual shutoff unknown. Suggested internal message (not sent by this review): Facilities and Finance, call Consumers Energy now and obtain written confirmation that service is active, shutoff is prevented and the transfer is safely arranged; reconcile existing payment before any retry.",
       "hot": true
     },
     {
-      "t": "ACT NOW 2: Silk: obtain authorized lot-specific QA disposition today. QA and fulfillment need reconciled testing, batch records and shipment trace. November 13 discrepancies are 40 days old; automatic CRM availability is not human QA release. Owner: Aidan with Aaron, Evelyn and human Sam (proposed). Due: Today, December23; discrepancies40calendar daysold. Suggested internal message (not sent by this review): Aaron and Evelyn, meet Sam at the physical Silk stock today and document both lots’ authorized QA disposition and shipment trace before further fulfillment.",
+      "t": "ACT NOW 2: Silk: obtain authorized lot-specific QA disposition today. QA and fulfillment need reconciled testing, batch records and shipment trace. November13 discrepancies are41calendar daysold; automatic CRM availability is not human QA release. Owner: Aidan with Aaron, Evelyn and human Sam (proposed). Due: Today, December24; discrepancies41calendar daysold. Suggested internal message (not sent by this review): Aaron and Evelyn, meet Sam at the physical Silk stock today and document both lots’ authorized QA disposition and shipment trace before further fulfillment.",
       "hot": true
     },
     {
-      "t": "ACT NOW 3: Verify the December21 promised overnight shipment. Warehouse and the customer owner need execution evidence for Aidan’s December 21 Sent same-day overnight promise. The promised dispatch day passed 2 calendar days ago; bounded retrieval did not establish linked execution, not proof of failed delivery. Owner: Aidan with Warehouse/Logistics and human Sam for customer communication (proposed). Due: Today, December23; promised dispatch day2calendar dayspast, execution unknown. Suggested internal message (not sent by this review): Warehouse, retrieve the packed contents, destination, carrier acceptance and tracking for the material I promised to overnight December 21, and bring any unfulfilled commitment to Sam and me today before another customer promise.",
+      "t": "ACT NOW 3: IPFS: obtain written insurance-continuity disposition. Finance and insurance need to reconcile a new December23 intent-to-cancel notice. Its January5 receipt deadline is12calendar days away; earlier notices remain unresolved. Neither cancellation nor extension of earlier conditions is established. Owner: Aidan with human Finance and insurance broker (proposed). Due: Verify today, December24; printed receipt deadline January5,2027 at5PMCentral/6PMEastern,12calendar daysaway; earlier conditions not superseded. Suggested internal message (not sent by this review): Finance and our broker, reconcile the new IPFS notice with prior notices and payment attempts today and obtain written policy-continuity and notice-disposition confirmation before any repeat payment.",
       "hot": true
     }
   ],
   "next": [
-    "Recommendation: Obtain utility-issued continuity confirmation first, then close Silk’s controlled QA disposition; proposed owners and suggested messages are not accepted assignments or sent communications.",
-    "Scheduled: Primary calendar: 2 entries, today 4:30 PM Eastern busy and tomorrow 10 AM tentative. Email also reports a 3 PM Eastern meeting notification today absent from returned calendar; confirm it first, not accepted booking. CRM: 1 dated task today, none December 24–25; 9 past-dated. Invitations/tasks do not prove attendance/completion.",
-    "Noise: 82 lower-ranked anchored conversations reviewed; expanded filter, not directly comparable with prior77, not a complete census or clearance.",
-    "Overnight commitment execution retains third over SOCRI/Estogel because it is an explicit past-dated customer commitment. Estogel now has carrier custody/location evidence, not label-only: latest reported scanLivonia, Novi pickup not confirmed. No supplied fixed run or pickup-ready deadline displaces the top3. Existing recovery case continues; logistics and IPFS displaced, not cleared.",
-    "Sources:Aidan’s Outlook, named-AidanCRM, calendar and attributed Purchasing assessment. 64freshInbox/8Sent;1091fullbodies/58queries;0caps/0queryerrors/0bodyerrors. Older targeted coverage not exhaustive. 60drafts,0new/0missing;59rawbodies/60visibletext unchanged;oneHTMLclassIDchange,threeblanksubjectdrafts gainedfiveidenticalPNGlogos. No compose rendering/signature/readiness/approval proof. PackinglistonepageTEXTonly;fivePNGsdownloaded/hashed,onerepresentativevisual. Technical originals and prior unchanged documents not inspected. Overnight status safeEmail-summaryonly. WhatsAppfreshQRsignout. No operational actions."
+    "Recommendation: Confirm utility continuity first, then secure Silk’s controlled QA disposition and written insurance status; owners are proposed and suggested messages are unsent.",
+    "Scheduled: Primary calendar:0entries returned December24–27,hasMorefalse; prior10AMtentative nowabsent, not proof of cancellation/attendance. CRM:0dated tasks inside48hours,7pastdated; next dated task December28. Confirm schedule changes rather than infer availability.",
+    "Noise: 103 lower-ranked anchored conversations reviewed; expanded filter, not directly comparable with prior82, not a complete census or clearance.",
+    "New IPFS facility-wide insurance-continuity warning displaces December21 overnight execution from third; shipment execution remains unresolved3days after the promised dispatch, not cleared. SOCRI/Estogel also remain displaced, not cleared; Estogel carrier now confirms December23 collection signedA.KRAIM, not internal receiving/netmass/QA.",
+    "Sources:Aidan’s Outlook, named-AidanCRM, calendar and attributed Purchasing assessment. 72freshInbox/12Sent;1137fullbodies/59queries;0caps/0queryerrors/0bodyerrors. Older targeted coverage bounded, not exhaustive. 60drafts,0new/0missing;all60raw/visiblebodies unchanged,onePNGadded/visuallyinspected,not compose rendering/signature/readiness/approval proof. TenPDFs text-only,2Stepanimages visual; unchanged BMR/utility not reaudited, technical originals withheld. WhatsAppfreshQRsignout. Nine separately authorized RFQs alreadySent, not executed by this review. No operational actions."
   ],
   "kb": [],
-  "signal": "Obtain utility-issued continuity confirmation first, then close Silk’s controlled QA disposition; proposed owners and suggested messages are not accepted assignments or sent communications.",
+  "signal": "Confirm utility continuity first, then secure Silk’s controlled QA disposition and written insurance status; owners are proposed and suggested messages are unsent.",
   "redflags": [
-    "Facilities and production need utility-issued clearance. The shutoff threshold passed two days ago; the ordinary December30 bill due date does not extend the December21 notice. Actual outage remains unconfirmed.",
-    "QA and fulfillment need reconciled testing, batch records and shipment trace. November 13 discrepancies are 40 days old; automatic CRM availability is not human QA release.",
-    "Warehouse and the customer owner need execution evidence for Aidan’s December 21 Sent same-day overnight promise. The promised dispatch day passed 2 calendar days ago; bounded retrieval did not establish linked execution, not proof of failed delivery."
+    "Facilities and production need utility-issued clearance. The December21 shutoff threshold passed3calendar days; the ordinary December30 bill does not extend it. Actual outage remains unconfirmed.",
+    "QA and fulfillment need reconciled testing, batch records and shipment trace. November13 discrepancies are41calendar daysold; automatic CRM availability is not human QA release.",
+    "Finance and insurance need to reconcile a new December23 intent-to-cancel notice. Its January5 receipt deadline is12calendar days away; earlier notices remain unresolved. Neither cancellation nor extension of earlier conditions is established."
   ],
   "team": [
     {
       "name": "Purchasing",
-      "status": "Initial and sole revised substantive assessments received within original strict deadline;closed2026-12-23T12:12:34.896761+00:00. Zero independent private-source queries, Email/owner actual evidence attributed. Sole combined repair consumed, full inventories owner-accessible but omitted bounded repair."
+      "status": "Initial and sole revised substantive assessments received by original strict deadline;closed2026-12-24T12:12:16.605605+00:00. Zero independent private-source queries; actual Email/owner attribution. Sole repair consumed; full inventories owner-accessible but omitted bounded repair."
     },
     {
       "name": "Email",
-      "status": "Actual fullreport/19safeoriginalobjects/60drafts/82loweranchors/58queries/72fresh/53carriedheaders and attachmentfindings delivered. Draftchanges explicit, no gateclosure. Estogel custody progressed, VEVOR actual holdingreply, no remedy."
+      "status": "Actual fullreport/33safeoriginalobjects/60drafts/103loweranchors/59queries/84freshheaders and attachmentfindings delivered. New IPFS warning; carrier-confirmed Estogel collection not netmass/QA; finalPNGvisualupdate applied."
     }
   ],
   "pipeline": null,
   "pipelineDeals": [],
-  "noise": "82 lower-ranked anchored conversations reviewed; expanded filter, not directly comparable with prior77, not a complete census or clearance.",
+  "noise": "103 lower-ranked anchored conversations reviewed; expanded filter, not directly comparable with prior82, not a complete census or clearance.",
   "teamMembers": {
     "aidan": {
       "display_name": "Aidan",
@@ -53,7 +53,7 @@
       "tasks": [
         "Consumers Energy: confirm service continuity now",
         "Silk: obtain authorized lot-specific QA disposition today",
-        "Verify the December21 promised overnight shipment"
+        "IPFS: obtain written insurance-continuity disposition"
       ],
       "notes": "Read-only review; no commercial commitments or operational changes."
     }
@@ -61,28 +61,28 @@
   "revenueActions": [
     {
       "title": "Consumers Energy: confirm service continuity now",
-      "why": "Facilities and production need utility-issued clearance. The shutoff threshold passed two days ago; the ordinary December30 bill due date does not extend the December21 notice. Actual outage remains unconfirmed.",
+      "why": "Facilities and production need utility-issued clearance. The December21 shutoff threshold passed3calendar days; the ordinary December30 bill does not extend it. Actual outage remains unconfirmed.",
       "owner": "Aidan with Facilities and human Finance (proposed)",
-      "timing": "Today, December23; notice threshold passed2calendar days, actual shutoff unknown",
+      "timing": "Today, December24; notice threshold3calendar dayspast, actual shutoff unknown",
       "send": "Facilities and Finance, call Consumers Energy now and obtain written confirmation that service is active, shutoff is prevented and the transfer is safely arranged; reconcile existing payment before any retry.",
       "est_value": "UNVERIFIED",
       "value": "Operational continuity"
     },
     {
       "title": "Silk: obtain authorized lot-specific QA disposition today",
-      "why": "QA and fulfillment need reconciled testing, batch records and shipment trace. November 13 discrepancies are 40 days old; automatic CRM availability is not human QA release.",
+      "why": "QA and fulfillment need reconciled testing, batch records and shipment trace. November13 discrepancies are41calendar daysold; automatic CRM availability is not human QA release.",
       "owner": "Aidan with Aaron, Evelyn and human Sam (proposed)",
-      "timing": "Today, December23; discrepancies40calendar daysold",
+      "timing": "Today, December24; discrepancies41calendar daysold",
       "send": "Aaron and Evelyn, meet Sam at the physical Silk stock today and document both lots’ authorized QA disposition and shipment trace before further fulfillment.",
       "est_value": "UNVERIFIED",
       "value": "Operational continuity"
     },
     {
-      "title": "Verify the December21 promised overnight shipment",
-      "why": "Warehouse and the customer owner need execution evidence for Aidan’s December 21 Sent same-day overnight promise. The promised dispatch day passed 2 calendar days ago; bounded retrieval did not establish linked execution, not proof of failed delivery.",
-      "owner": "Aidan with Warehouse/Logistics and human Sam for customer communication (proposed)",
-      "timing": "Today, December23; promised dispatch day2calendar dayspast, execution unknown",
-      "send": "Warehouse, retrieve the packed contents, destination, carrier acceptance and tracking for the material I promised to overnight December 21, and bring any unfulfilled commitment to Sam and me today before another customer promise.",
+      "title": "IPFS: obtain written insurance-continuity disposition",
+      "why": "Finance and insurance need to reconcile a new December23 intent-to-cancel notice. Its January5 receipt deadline is12calendar days away; earlier notices remain unresolved. Neither cancellation nor extension of earlier conditions is established.",
+      "owner": "Aidan with human Finance and insurance broker (proposed)",
+      "timing": "Verify today, December24; printed receipt deadline January5,2027 at5PMCentral/6PMEastern,12calendar daysaway; earlier conditions not superseded",
+      "send": "Finance and our broker, reconcile the new IPFS notice with prior notices and payment attempts today and obtain written policy-continuity and notice-disposition confirmation before any repeat payment.",
       "est_value": "UNVERIFIED",
       "value": "Operational continuity"
     }
@@ -91,40 +91,40 @@
     {
       "rank": 1,
       "title": "Consumers Energy: confirm service continuity now",
-      "why": "Facilities and production need utility-issued clearance. The shutoff threshold passed two days ago; the ordinary December30 bill due date does not extend the December21 notice. Actual outage remains unconfirmed.",
+      "why": "Facilities and production need utility-issued clearance. The December21 shutoff threshold passed3calendar days; the ordinary December30 bill does not extend it. Actual outage remains unconfirmed.",
       "owner": "Aidan with Facilities and human Finance (proposed)",
-      "due": "Today, December23; notice threshold passed2calendar days, actual shutoff unknown",
+      "due": "Today, December24; notice threshold3calendar dayspast, actual shutoff unknown",
       "priority": "high",
       "revenue": "Operational continuity"
     },
     {
       "rank": 2,
       "title": "Silk: obtain authorized lot-specific QA disposition today",
-      "why": "QA and fulfillment need reconciled testing, batch records and shipment trace. November 13 discrepancies are 40 days old; automatic CRM availability is not human QA release.",
+      "why": "QA and fulfillment need reconciled testing, batch records and shipment trace. November13 discrepancies are41calendar daysold; automatic CRM availability is not human QA release.",
       "owner": "Aidan with Aaron, Evelyn and human Sam (proposed)",
-      "due": "Today, December23; discrepancies40calendar daysold",
+      "due": "Today, December24; discrepancies41calendar daysold",
       "priority": "high",
       "revenue": "Operational continuity"
     },
     {
       "rank": 3,
-      "title": "Verify the December21 promised overnight shipment",
-      "why": "Warehouse and the customer owner need execution evidence for Aidan’s December 21 Sent same-day overnight promise. The promised dispatch day passed 2 calendar days ago; bounded retrieval did not establish linked execution, not proof of failed delivery.",
-      "owner": "Aidan with Warehouse/Logistics and human Sam for customer communication (proposed)",
-      "due": "Today, December23; promised dispatch day2calendar dayspast, execution unknown",
+      "title": "IPFS: obtain written insurance-continuity disposition",
+      "why": "Finance and insurance need to reconcile a new December23 intent-to-cancel notice. Its January5 receipt deadline is12calendar days away; earlier notices remain unresolved. Neither cancellation nor extension of earlier conditions is established.",
+      "owner": "Aidan with human Finance and insurance broker (proposed)",
+      "due": "Verify today, December24; printed receipt deadline January5,2027 at5PMCentral/6PMEastern,12calendar daysaway; earlier conditions not superseded",
       "priority": "high",
       "revenue": "Operational continuity"
     }
   ],
   "pipelineStat": {
-    "note": "Primary calendar: 2 entries, today 4:30 PM Eastern busy and tomorrow 10 AM tentative. Email also reports a 3 PM Eastern meeting notification today absent from returned calendar; confirm it first, not accepted booking. CRM: 1 dated task today, none December 24–25; 9 past-dated. Invitations/tasks do not prove attendance/completion.",
+    "note": "Primary calendar:0entries returned December24–27,hasMorefalse; prior10AMtentative nowabsent, not proof of cancellation/attendance. CRM:0dated tasks inside48hours,7pastdated; next dated task December28. Confirm schedule changes rather than infer availability.",
     "open_purchase_orders": null,
     "open_purchase_orders_value": "UNVERIFIED",
     "long_lead_items": [],
     "unverified_raw_material_prices": [],
     "overdue_purchasing_tasks": [],
     "suppliers_awaiting_response": "UNVERIFIED",
-    "last_verified": "2026-12-23T12:13:34.544Z"
+    "last_verified": "2026-12-24T12:12:47.555Z"
   },
   "purchasingIntelligence": null
 }
